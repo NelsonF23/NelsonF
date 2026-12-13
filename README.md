@@ -27,7 +27,6 @@ Hasil akhirnya (80 rekaman uji, rinciannya ada di [`dokumentasi_hasil.md`](dokum
 | Dokumen | Isi |
 |---|---|
 | [`dokumentasi_hasil.md`](dokumentasi_hasil.md) | Perbandingan hasil keempat model |
-| [`laporan_teknis.md`](laporan_teknis.md) | Laporan teknis lengkap |
 | [`DOKUMENTASI_WEB.md`](DOKUMENTASI_WEB.md) | Build WebAssembly, Hugging Face, dan deploy Vercel |
 | [`DOKUMENTASI_FINETUNE_M1.md`](DOKUMENTASI_FINETUNE_M1.md) | Proses fine-tune M1 di Colab |
 | [`DOKUMENTASI_LATIH_M2.md`](DOKUMENTASI_LATIH_M2.md) | Proses fine-tune M2 di Colab |
@@ -49,7 +48,6 @@ Asisten-Belanja-Dapur/
 ├── DOKUMENTASI_LATIH_M2.md       ← langkah fine-tune M2 di Colab
 ├── DOKUMENTASI_WEB.md            ← build WASM, Hugging Face, Vercel
 ├── dokumentasi_hasil.md          ← laporan hasil (dibuat buat_dokumentasi.py)
-├── laporan_teknis.md             ← laporan teknis, 8 bab
 │
 ├── naskah_asli.csv               ← naskah 80 kalimat (ekspor dari Google Sheet)
 ├── script.csv                    ← naskah yang sudah dirapikan: id, jenis, transcript, items

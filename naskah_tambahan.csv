@@ -1,0 +1,143 @@
+id,jenis,transcript,items
+81,tambah,"Tambah roti, pisang, dan wortel ke daftar.",roti|pisang|wortel
+82,tambah,"Catetin kentang sekilo, susu, mentimun, kopi sama jahe dong.",kentang|susu|timun|kopi|jahe
+83,tambah,"Kita butuh jeruk, teh celup sama mie instan.",jeruk|teh celup|mie instan
+84,hapus,"Hapus gula pasir, tempe, dan tahu.",gula pasir|tempe|tahu
+85,hapus,"Daging sapi, minyak goreng, terigu, cabai, dan tepung beras gak usah.",daging sapi|minyak goreng|tepung terigu|cabai|tepung beras
+86,hapus,Ga jadi kangkung dan kubis.,kangkung|kol
+87,hapus,"Ga jadi sawi, sirup, bawang abang sama gula merah.",sawi|sirup|bawang merah|gula merah
+88,tambah,"Oke, catetin kunyit sama beras dong.",kunyit|beras
+89,hapus,"Hapus brokoli, bawang putih, ikan sama buncis dari daftar.",brokoli|bawang putih|ikan|buncis
+90,hapus,Hapus kecap asin sama mentega.,kecap asin|mentega
+91,tambah,"Stok apel, semangka, garam, dan tomat habis.",apel|semangka|garam|tomat
+92,centang,"Eh, oke, sabun cuci piring sama bawang bombay sudah.",sabun cuci piring|bawang bombay
+93,hapus,Hapus udang dari daftar.,udang
+94,tambah,"Eh, aku perlu ayam sekilo sama jus jeruk.",ayam|jus jeruk
+95,centang,Telur puyuh udah dapat.,telur puyuh
+96,tambah,Kita butuh santan.,santan
+97,centang,Kopi sama telor udah di troli.,kopi|telur
+98,hapus,Hapus tahu sama air mineral.,tahu|air mineral
+99,centang,Sudah ambil kecap manis.,kecap manis
+100,hapus,"Saus sambal, migor, jus jeruk sama ayam nggak jadi deh.",saus sambal|minyak goreng|jus jeruk|ayam
+101,tambah,"Masukin kecap manis, tisu dua pak, dan jeruk ke list.",kecap manis|tisu|jeruk
+102,tambah,Beli bayam dua ikat.,bayam
+103,tambah,Tolong catat semangka.,semangka
+104,centang,"Centang tisu, brokoli sama tomat.",tisu|brokoli|tomat
+105,tambah,"Hmm, tambahin bawang putih satu ons.",bawang putih
+106,tambah,"Masukin jahe, baterai, dan apel enam buah ke list.",jahe|apel
+107,hapus,"Hapus kecap asin, sawi sama air mineral.",kecap asin|sawi|air mineral
+108,hapus,"Batal beli udang, garam, gula merah, dan pisang.",udang|garam|gula merah|pisang
+109,hapus,"Oh iya, mie instan sama timun gak usah.",mie instan|timun
+110,hapus,"Gak usah beli telur puyuh, mentega, roti sama wortel.",telur puyuh|mentega|roti|wortel
+111,hapus,"Hapus daging sapi, buncis, sirup sama kol.",daging sapi|buncis|sirup|kol
+112,centang,Centang cabe dan susu.,cabai|susu
+113,hapus,Batal beli telur sama santan.,telur|santan
+114,centang,"Sudah ambil baterai, tepung terigu, dan saus sambal.",tepung terigu|saus sambal
+115,tambah,"Hmm, stok bayem sama kunyit habis.",bayam|kunyit
+116,tambah,"Oh iya, beliin kangkung sama tempe ya.",kangkung|tempe
+117,centang,Ikan udah aku ambil.,ikan
+118,tambah,"Eh, tambahin bawang merah satu ons, sabun cuci piring sama kentang sekilo.",bawang merah|sabun cuci piring|kentang
+119,hapus,Sabun cuci piring gak usah.,sabun cuci piring
+120,centang,"Oke, bawang bombay sudah.",bawang bombay
+121,hapus,Hapus jahe dan gula pasir.,jahe|gula pasir
+122,centang,Teh celup beres.,teh celup
+123,hapus,"Eh, ga jadi jeruk dan susu.",jeruk|susu
+124,hapus,Sawi nggak jadi deh.,sawi
+125,centang,Udah dapet cabai.,cabai
+126,hapus,"Hapus gula merah, tepung beras, dan garam dari daftar.",gula merah|tepung beras|garam
+127,tambah,"Hmm, tambahin tisu dan baterai.",tisu
+128,tambah,"Terus, catat tomat, air mineral, jus jeruk, dan roti.",tomat|air mineral|jus jeruk|roti
+129,centang,Pisang sama kopi beres.,pisang|kopi
+130,centang,Sudah ambil bawang merah.,bawang merah
+131,tambah,Masukin udang sama beras ke list.,udang|beras
+132,hapus,Hapus tepung beras dan mentega dari daftar.,tepung beras|mentega
+133,centang,"Nah, ceklis telur puyuh dan santan.",telur puyuh|santan
+134,hapus,Sirup dan brokoli gak usah.,sirup|brokoli
+135,tambah,Tambah ikan ke daftar.,ikan
+136,tambah,Mau beli saus sambal.,saus sambal
+137,centang,"Oke, teh celup dan semangka sudah.",teh celup|semangka
+138,tambah,"Tulis daging sapi setengah kilo, minyak goreng, gulpas, dan bayam dua ikat di daftar belanja.",daging sapi|minyak goreng|gula pasir|bayam
+139,tambah,Tulis beras di daftar belanja.,beras
+140,centang,Ceklis tahu sama panci.,tahu
+141,hapus,Gak usah beli bawang putih.,bawang putih
+142,tambah,Tolong catat kangkung dan wortel.,kangkung|wortel
+143,tambah,"Hmm, beli kentang, korek api, kunyit, bawang bombay, kecap asin, dan tempe.",kentang|kunyit|bawang bombay|kecap asin|tempe
+144,centang,"Centang kol, mentimun, ayam, sirup, dan mie instan.",kol|timun|ayam|sirup|mie instan
+145,centang,"Oke, kunyit, terigu, kecap manis sama buncis sudah.",kunyit|tepung terigu|kecap manis|buncis
+146,tambah,"Mau beli plastik sampah, mie instan, telor setengah kilo sama garam.",mie instan|telur|garam
+147,tambah,Nanti beli sawi sama ikan juga.,sawi|ikan
+148,tambah,Stok roti sama sabun cuci piring habis.,roti|sabun cuci piring
+149,tambah,"Stok udang, susu kotak dua liter, dan saus sambal habis.",udang|susu|saus sambal
+150,tambah,Mau beli apel sama terigu.,apel|tepung terigu
+151,centang,Centang apel.,apel
+152,hapus,Hapus bawang bombay.,bawang bombay
+153,tambah,"Eh, tulis bawang putih satu ons di daftar belanja.",bawang putih
+154,centang,"Bentar, ayam sudah masuk troli.",ayam
+155,hapus,"Cabai, kopi sama santan gak usah.",cabai|kopi|santan
+156,tambah,Tolong tambahkan jus jeruk dan kangkung.,jus jeruk|kangkung
+157,tambah,Kita butuh beras sama pisang.,beras|pisang
+158,tambah,Stok bawang merah satu ons sama kentang sekilo habis.,bawang merah|kentang
+159,hapus,Hapus daging sapi dan minyak goreng.,daging sapi|minyak goreng
+160,centang,"Bentar, oke, buncis sudah.",buncis
+161,tambah,Mau beli tisu.,tisu
+162,tambah,Masukin kol sama air mineral satu dus ke list.,kol|air mineral
+163,tambah,Tolong catat mentega.,mentega
+164,centang,"Oh iya, telur dan gula pasir masuk keranjang.",telur|gula pasir
+165,tambah,Mau beli brokoli.,brokoli
+166,hapus,Telur puyuh gak usah.,telur puyuh
+167,hapus,Kecap manis dan tahu nggak jadi deh.,kecap manis|tahu
+168,hapus,"Ga jadi tepung beras, kecap asin, dan wortel.",tepung beras|kecap asin|wortel
+169,tambah,Tulis tomat sama sendok di daftar belanja.,tomat
+170,centang,"Jahe, ayam, dan semangka masuk keranjang.",jahe|ayam|semangka
+171,tambah,"Masukin timun, jeruk sama teh celup ke list.",timun|jeruk|teh celup
+172,tambah,"Oh iya, stok susu tiga kotak, tempe, buncis, dan gula merah habis.",susu|tempe|buncis|gula merah
+173,tambah,Stok teh celup habis.,teh celup
+174,tambah,Tolong catat bayem.,bayam
+175,centang,"Oke, garam udah dapat.",garam
+176,tambah,Beliin bawang bombay dan tepung terigu ya.,bawang bombay|tepung terigu
+177,tambah,"Masukin daging sapi setengah kilo, tempe, kunyit, dan udang ke list.",daging sapi|tempe|kunyit|udang
+178,centang,"Nah, wortel, minyak goreng, dan roti sudah masuk troli.",wortel|minyak goreng|roti
+179,centang,"Oh iya, mentega, kentang, sabun cuci piring, bayem, dan santan sudah diambil.",mentega|kentang|sabun cuci piring|bayam|santan
+180,hapus,"Bentar, ga jadi jus jeruk dan saus sambal.",jus jeruk|saus sambal
+181,hapus,"Ga jadi mie instan, kecap manis, pisang sama jahe.",mie instan|kecap manis|pisang|jahe
+182,centang,Tomat dan kangkung sudah masuk troli.,tomat|kangkung
+183,hapus,"Ga jadi tahu, telur, beras, dan ikan.",tahu|telur|beras|ikan
+184,hapus,"Nah, hapus timun.",timun
+185,hapus,Hapus bawang merah.,bawang merah
+186,centang,Bawang putih dan gula merah sudah masuk troli.,bawang putih|gula merah
+187,centang,Semangka sudah masuk troli.,semangka
+188,hapus,Gula pasir gak usah.,gula pasir
+189,centang,Tepung beras sama jeruk sudah masuk troli.,tepung beras|jeruk
+190,centang,Ceklis sirup.,sirup
+191,centang,"Telur puyuh, kol, dan lombok masuk keranjang.",telur puyuh|kol|cabai
+192,centang,Tisu sama tomat sudah masuk troli.,tisu|tomat
+193,tambah,Stok air mineral habis.,air mineral
+194,tambah,Tolong tambahkan kecap asin.,kecap asin
+195,hapus,Hapus sawi dari daftar.,sawi
+196,centang,"Centang brokoli, bayam sama gula merah.",brokoli|bayam|gula merah
+197,centang,"Semangka, sabun cuci piring, dan kopi beres.",semangka|sabun cuci piring|kopi
+198,centang,"Gulpas, jus jeruk sama panci udah di troli.",gula pasir|jus jeruk
+199,tambah,"Jangan lupa tempe, bawang bombay sama apel.",tempe|bawang bombay|apel
+200,tambah,"Tolong catat saus sambal, kunyit, roti, dan tisu.",saus sambal|kunyit|roti|tisu
+201,centang,Sawi dan minyak goreng masuk keranjang.,sawi|minyak goreng
+202,centang,Sudah ambil tepung beras.,tepung beras
+203,hapus,Daging sapi sama telor gak usah.,daging sapi|telur
+204,hapus,Ga jadi ayam sama teh celup.,ayam|teh celup
+205,hapus,Batal beli ikan sama apel.,ikan|apel
+206,tambah,Catetin buncis sama air mineral dong.,buncis|air mineral
+207,tambah,Stok susu sama cabai habis.,susu|cabai
+208,tambah,Tambahin santan.,santan
+209,tambah,Masukin beras ke list.,beras
+210,hapus,Hapus bawang putih dan timun dari daftar.,bawang putih|timun
+211,tambah,Nanti beli garam juga.,garam
+212,tambah,"Terus, catat kentang dan mi instan satu dus.",kentang|mie instan
+213,tambah,Mau beli kol sama kecap manis.,kol|kecap manis
+214,tambah,Stok kecap asin sama telur puyuh habis.,kecap asin|telur puyuh
+215,tambah,Aku perlu bawang merah satu ons dan brokoli.,bawang merah|brokoli
+216,centang,Udah dapet wortel.,wortel
+217,centang,Udang udah dapat.,udang
+218,hapus,Sirup dan mentega nggak jadi deh.,sirup|mentega
+219,hapus,Hapus kangkung.,kangkung
+220,hapus,"Oh iya, ga jadi jeruk dan tahu.",jeruk|tahu
+221,centang,Kopi dan pisang udah di troli.,kopi|pisang
+222,hapus,Jahe dan tepung terigu gak usah.,jahe|tepung terigu

@@ -27,6 +27,8 @@ Hasil akhirnya (80 rekaman uji, rinciannya ada di [`dokumentasi_hasil.md`](dokum
 | Dokumen | Isi |
 |---|---|
 | [`dokumentasi_hasil.md`](dokumentasi_hasil.md) | Perbandingan hasil keempat model |
+| [`DATASET.md`](DATASET.md) | Kartu dataset: isi, hasil pemeriksaan kualitas, keterbatasan |
+| [`PANDUAN_REKAM.md`](PANDUAN_REKAM.md) | Rencana rekaman putaran 2, augmentasi realistis, dan uji bising |
 | [`DOKUMENTASI_WEB.md`](DOKUMENTASI_WEB.md) | Build WebAssembly, Hugging Face, dan deploy Vercel |
 | [`DOKUMENTASI_FINETUNE_M1.md`](DOKUMENTASI_FINETUNE_M1.md) | Proses fine-tune M1 di Colab |
 | [`DOKUMENTASI_LATIH_M2.md`](DOKUMENTASI_LATIH_M2.md) | Proses fine-tune M2 di Colab |
@@ -52,6 +54,10 @@ Asisten-Belanja-Dapur/
 ├── naskah_asli.csv               ← naskah 80 kalimat (ekspor dari Google Sheet)
 ├── script.csv                    ← naskah yang sudah dirapikan: id, jenis, transcript, items
 ├── metadata.csv                  ← daftar rekaman dan durasinya (dibuat validasi.py)
+├── laporan_kualitas.csv          ← hasil QC per rekaman (dibuat cek_kualitas.py)
+├── speakers.csv                  ← data pembicara (jenis kelamin, usia, logat, perangkat, tempat)
+├── naskah_tambahan.csv           ← naskah rekaman putaran 2 (dibuat buat_naskah_tambahan.py)
+├── lembar_rekam/                 ← urutan baca acak per pembicara untuk putaran 2
 ├── splits.json                   ← pembagian latih/val/uji untuk 5 putaran (dibuat splits.py)
 ├── segmen.json                   ← batas waktu tiap kata untuk M3 (potong_kata.py + perbaiki_segmen.py)
 ├── segmen_asli.json              ← salinan segmen.json sebelum diperbaiki
@@ -60,6 +66,7 @@ Asisten-Belanja-Dapur/
 ├── raw/spk01..spk05/             ← rekaman asli (001.wav … 080.wav)
 ├── raw_backup_format/            ← salinan .wav yang formatnya palsu (perbaiki_format.py)
 ├── processed/spk01..spk05/       ← rekaman 16 kHz mono, dipakai semua model
+├── processed_bising/             ← (tidak masuk Git) set uji bising dari buat_uji_bising.py
 ├── cek_klip/                     ← potongan kata untuk didengar manual (periksa_segmen.py)
 │
 ├── models/
@@ -93,7 +100,7 @@ Modul-modul ini di-`import` oleh skrip lain dan tidak dijalankan sendiri.
 | `nlu_phoneme.py` | NLU untuk keluaran fonem M1 (perlu `g2p_id_py`) |
 | `metrics.py` | Edit distance, F1 barang, statistik latensi |
 | `hasil_io.py` | Baca/tulis format CSV di `hasil/` |
-| `augment.py` | Augmentasi derau dan kecepatan saat pelatihan |
+| `augment.py` | Augmentasi saat pelatihan: derau dan kecepatan (lama), plus `AugmentasiRealistis` (keramaian, gema, dengung, mic murah, volume, jeda) |
 | `m3_utils.py` | Fungsi untuk M3: penjajaran CTC, fitur mel, dekode |
 | `bcresnet.py` | Arsitektur BC-ResNet (M3) |
 | `m2_ringan.py` | Memangkas lapisan dan mengubah M2 ke int8 |
@@ -109,6 +116,9 @@ Modul-modul ini di-`import` oleh skrip lain dan tidak dijalankan sendiri.
 | 5 | `konversi.py` | `raw/` → `processed/` (16 kHz mono, perlu `ffmpeg`) |
 | 6 | `cek_processed.py` | Memastikan semua berkas di `processed/` sudah 16 kHz mono |
 | 7 | `splits.py` | Membuat `splits.json` |
+| 8 | `cek_kualitas.py` | QC otomatis (level, SNR, jeda, terpotong, tempo) → `laporan_kualitas.csv` |
+| – | `buat_uji_bising.py` | Membuat set uji bising di `processed_bising/` (pasar SNR 20/10/5 dB, dapur) |
+| – | `buat_naskah_tambahan.py` | Naskah putaran 2 yang seimbang → `naskah_tambahan.csv`, `lembar_rekam/` |
 
 ### 2. M0, Whisper tanpa pelatihan
 

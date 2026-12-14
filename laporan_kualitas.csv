@@ -1,0 +1,401 @@
+spk,id,jenis,transcript,sr,durasi,rms_db,peak,clip_pct,snr_db,hening_awal,hening_akhir,suku_kata_per_detik,z_tempo,masalah,path
+spk01,1,tambah,Tolong catat susu.,16000,2.389,-21.267574,0.822,0.0,47.46,0.55,0.63,5.042,-0.137,,processed/spk01/001.wav
+spk01,2,tambah,Beli telur sama ikan.,16000,2.24,-20.707058,0.716,0.0,42.086,0.53,0.32,5.839,0.779,,processed/spk01/002.wav
+spk01,3,tambah,Catat bayam sama udang.,16000,2.133,-21.294859,0.714,0.0,42.17,0.39,0.39,6.015,0.981,,processed/spk01/003.wav
+spk01,4,tambah,Tambah roti sama sirup ke daftar belanja.,16000,3.435,-21.215143,0.637,0.0,41.502,0.5,0.47,5.738,0.662,,processed/spk01/004.wav
+spk01,5,tambah,Jangan lupa cabe sama tisu.,16000,2.645,-21.620195,0.689,0.0,40.849,0.65,0.25,5.78,0.711,,processed/spk01/005.wav
+spk01,6,tambah,"Tolong catat susu, bayam, telur, dan roti.",16000,3.883,-20.306114,0.882,0.0,43.299,0.18,0.31,3.858,-1.498,,processed/spk01/006.wav
+spk01,7,tambah,"Beli tomat, wortel, dan daging sapi.",16000,2.987,-21.116049,0.615,0.0,42.532,0.52,0.41,5.392,0.265,,processed/spk01/007.wav
+spk01,8,tambah,"Tambahin tempe, tahu, dan kentang.",16000,2.923,-22.810394,0.648,0.0,40.402,0.57,0.38,5.128,-0.038,,processed/spk01/008.wav
+spk01,9,tambah,"Mau beli bawang merah, bawang putih, dan cabai.",16000,3.221,-21.888859,0.551,0.0,40.681,0.34,0.51,5.957,0.915,,processed/spk01/009.wav
+spk01,10,tambah,"Catat ayam, kangkung, dan jeruk.",16000,2.624,-22.7159,0.604,0.0,40.588,0.6,0.31,5.325,0.189,,processed/spk01/010.wav
+spk01,11,tambah,Besok beli beras sama minyak goreng.,16000,2.56,-22.105053,0.532,0.0,39.509,0.29,0.31,6.186,1.177,,processed/spk01/011.wav
+spk01,12,tambah,Masukin gula pasir sama gula merah ke list.,16000,3.371,-21.976837,0.518,0.0,41.051,0.19,0.56,5.769,0.699,,processed/spk01/012.wav
+spk01,13,tambah,Jangan lupa kecap manis dan garam.,16000,2.88,-22.302237,0.615,0.0,40.12,0.62,0.28,5.612,0.518,,processed/spk01/013.wav
+spk01,14,tambah,Beli mie instan lima bungkus.,16000,2.773,-21.33648,0.595,0.0,40.654,0.33,0.63,5.028,-0.153,,processed/spk01/014.wav
+spk01,15,tambah,Catat telur sekilo.,16000,2.133,-22.618505,0.625,0.0,41.615,0.31,0.47,5.263,0.117,,processed/spk01/015.wav
+spk01,16,tambah,Tambahin minyak goreng dua liter sama santan.,16000,3.285,-21.460815,0.527,0.0,38.863,0.35,0.2,5.147,-0.016,,processed/spk01/016.wav
+spk01,17,tambah,Beli bayam dua ikat dan tomat setengah kilo.,16000,3.797,-22.277967,0.618,0.0,39.376,0.6,0.66,5.952,0.909,,processed/spk01/017.wav
+spk01,18,tambah,Jangan lupa bawang merah satu ons sama tepung beras.,16000,4.352,-20.915472,0.609,0.0,42.236,0.41,0.34,4.749,-0.474,,processed/spk01/018.wav
+spk01,19,tambah,Catat pisang satu sisir sama semangka.,16000,3.328,-22.197294,0.866,0.0,41.581,0.55,0.4,5.508,0.399,,processed/spk01/019.wav
+spk01,20,tambah,Tambah susu tiga kotak sama apel.,16000,3.093,-20.875452,0.77,0.0,42.726,0.36,0.12,4.633,-0.607,,processed/spk01/020.wav
+spk01,21,tambah,"Eh, tolong catat teh celup dan bawang bombay.",16000,3.691,-20.874226,0.941,0.0,44.332,0.45,0.68,5.118,-0.05,,processed/spk01/021.wav
+spk01,22,tambah,"Oh iya, beli sabun cuci piring sama saus sambal.",16000,4.245,-21.347813,0.669,0.0,45.176,0.63,0.62,5.369,0.239,,processed/spk01/022.wav
+spk01,23,tambah,"Apa ya, tambahin tepung terigu sama mentega.",16000,5.291,-22.586344,0.657,0.0,44.428,0.75,0.68,4.167,-1.143,,processed/spk01/023.wav
+spk01,24,tambah,"Hmm, catat santan, tepung beras, dan gula merah.",16000,5.44,-22.376873,0.524,0.0,43.783,0.67,0.55,3.571,-1.827,,processed/spk01/024.wav
+spk01,25,tambah,"Stok habis, perlu tisu, air mineral, dan kopi.",16000,4.16,-20.21269,0.757,0.0,46.301,0.23,0.41,4.0,-1.334,,processed/spk01/025.wav
+spk01,26,tambah,"Beli daging sapi, udang, dan ikan.",16000,3.968,-20.469343,0.652,0.0,48.23,0.58,0.67,4.074,-1.249,,processed/spk01/026.wav
+spk01,27,tambah,"Tambahin kopi, teh celup, gula pasir, dan susu.",16000,4.16,-21.752584,0.557,0.0,43.648,0.52,0.41,4.673,-0.561,,processed/spk01/027.wav
+spk01,28,tambah,"Catat jahe, kunyit, dan bawang bombay.",16000,2.944,-19.099596,0.678,0.0,36.843,0.08,0.28,4.297,-0.993,,processed/spk01/028.wav
+spk01,29,tambah,"Beli apel, pisang, jeruk, dan semangka.",16000,4.181,-20.60176,0.767,0.0,45.692,0.52,0.4,3.704,-1.675,,processed/spk01/029.wav
+spk01,30,tambah,"Daftar belanja hari ini susu, roti, mentega, telur, dan sabun cuci piring.",16000,5.568,-21.27652,0.6,0.0,42.411,0.4,0.47,5.342,0.207,,processed/spk01/030.wav
+spk01,31,tambah,"Tolong catat sawi, brokoli, buncis, kol, dan timun.",16000,5.035,-20.346338,0.727,0.0,43.903,0.57,0.46,3.769,-1.6,,processed/spk01/031.wav
+spk01,32,tambah,"Beli ayam, tahu, tempe, bawang putih, cabai, dan kecap asin.",16000,5.824,-19.59833,0.754,0.0,34.315,0.68,0.07,3.762,-1.608,,processed/spk01/032.wav
+spk01,33,tambah,"Jangan lupa saus sambal, jus jeruk, sirup, dan telur puyuh.",16000,4.011,-19.13616,0.985,0.0,33.868,0.32,0.16,4.843,-0.365,,processed/spk01/033.wav
+spk01,34,tambah,"Catat kecap manis, kecap asin, garam, kunyit, dan jahe.",16000,4.587,-20.708836,0.725,0.0,33.031,0.44,0.43,4.595,-0.651,,processed/spk01/034.wav
+spk01,35,tambah,"Tambahin wortel, kentang, tomat, bayam, dan kangkung.",16000,4.16,-19.99375,0.746,0.0,34.645,0.38,0.4,4.167,-1.143,,processed/spk01/035.wav
+spk01,36,tambah,"Beli beras lima kilo, minyak goreng dua liter, gula pasir sekilo, dan telur sepuluh butir.",16000,6.059,-19.191864,0.742,0.0,33.645,0.39,0.16,5.464,0.348,,processed/spk01/036.wav
+spk01,37,tambah,"Mau beli bayem, sawi, sama brokoli.",16000,3.371,-18.81338,0.64,0.0,35.517,0.59,0.32,4.918,-0.28,,processed/spk01/037.wav
+spk01,38,tambah,"Catat buncis, kol, timun, dan telur puyuh.",16000,3.755,-19.636152,0.774,0.0,35.719,0.42,0.52,4.301,-0.988,,processed/spk01/038.wav
+spk01,39,tambah,Tambah mie instan dua dus sama tepung terigu.,16000,4.309,-19.635014,0.882,0.0,36.302,0.64,0.48,4.416,-0.856,,processed/spk01/039.wav
+spk01,40,tambah,"Beli air mineral, susu kotak, dan jus jeruk.",16000,3.627,-20.320465,0.707,0.0,34.644,0.43,0.41,5.054,-0.123,,processed/spk01/040.wav
+spk01,41,centang,Susu sudah diambil.,16000,1.877,-18.549124,0.634,0.0,36.328,0.53,0.02,4.58,-0.668,akhir mendadak/terpotong,processed/spk01/041.wav
+spk01,42,centang,Udah dapat telor.,16000,2.091,-20.258331,0.724,0.0,37.536,0.53,0.53,5.941,0.895,,processed/spk01/042.wav
+spk01,43,centang,Bayam masuk keranjang.,16000,2.347,-20.611868,0.704,0.0,35.941,0.39,0.62,5.303,0.163,,processed/spk01/043.wav
+spk01,44,centang,Ceklis roti.,16000,1.963,-21.144093,0.707,0.0,38.246,0.59,0.37,4.082,-1.241,,processed/spk01/044.wav
+spk01,45,centang,Centang tomat.,16000,1.749,-20.411623,0.653,0.0,37.224,0.46,0.38,4.494,-0.766,,processed/spk01/045.wav
+spk01,46,centang,Sudah ambil wortel.,16000,2.155,-19.141087,0.689,0.0,36.804,0.35,0.42,4.412,-0.861,,processed/spk01/046.wav
+spk01,47,centang,Tempe udah.,16000,1.515,-18.376225,0.779,0.0,36.312,0.45,0.19,4.706,-0.523,,processed/spk01/047.wav
+spk01,48,centang,Tahu sudah dapat.,16000,2.176,-19.805532,0.806,0.0,37.422,0.65,0.54,6.186,1.177,,processed/spk01/048.wav
+spk01,49,centang,Cabai sudah di troli.,16000,2.005,-18.31944,0.724,0.0,35.785,0.34,0.24,4.965,-0.226,,processed/spk01/049.wav
+spk01,50,centang,"Oke, kentang beres.",16000,2.133,-19.676495,0.679,0.0,33.61,0.43,0.3,4.348,-0.935,,processed/spk01/050.wav
+spk01,51,centang,Ceklis roti sama tomat.,16000,2.432,-20.120934,0.707,0.0,34.17,0.2,0.35,4.301,-0.988,,processed/spk01/051.wav
+spk01,52,centang,Susu dan telur sudah diambil.,16000,2.773,-19.437077,0.674,0.0,34.532,0.54,0.24,4.569,-0.681,,processed/spk01/052.wav
+spk01,53,centang,Udah dapat bayam sama wortel.,16000,2.496,-19.53965,0.955,0.0,36.559,0.44,0.29,5.714,0.635,,processed/spk01/053.wav
+spk01,54,centang,"Centang ayam, tahu, dan tempe.",16000,2.816,-19.873056,0.651,0.0,31.866,0.29,0.34,4.147,-1.165,,processed/spk01/054.wav
+spk01,55,centang,Bawang merah masuk keranjang.,16000,2.731,-20.250881,0.908,0.0,36.49,0.46,0.68,5.732,0.656,,processed/spk01/055.wav
+spk01,56,centang,Minyak goreng sudah diambil.,16000,2.56,-18.952778,0.615,0.0,34.536,0.4,0.48,4.819,-0.393,,processed/spk01/056.wav
+spk01,57,centang,Gula pasir udah dapat.,16000,2.197,-19.538792,0.874,0.0,37.407,0.43,0.48,6.299,1.308,,processed/spk01/057.wav
+spk01,58,centang,Beras sudah di troli.,16000,2.24,-19.984892,0.744,0.0,36.437,0.42,0.54,5.556,0.453,,processed/spk01/058.wav
+spk01,59,centang,Mie instan masuk keranjang.,16000,2.24,-19.656199,0.56,0.0,33.709,0.24,0.42,5.128,-0.038,,processed/spk01/059.wav
+spk01,60,centang,Kecap manis sudah diambil.,16000,2.581,-20.539848,0.64,0.0,31.223,0.67,0.26,4.908,-0.291,,processed/spk01/060.wav
+spk01,61,centang,"Eh, telur puyuh udah dapat.",16000,2.347,-19.230743,0.945,0.0,36.767,0.39,0.63,6.87,1.964,,processed/spk01/061.wav
+spk01,62,centang,"Oh iya, bawang putih sudah diambil.",16000,2.453,-17.815586,0.894,0.0,34.003,0.24,0.29,5.789,0.722,,processed/spk01/062.wav
+spk01,63,centang,"Nah, kopi sama teh celup beres.",16000,2.795,-22.92426,0.404,0.0,33.694,0.37,0.29,4.739,-0.485,,processed/spk01/063.wav
+spk01,64,centang,"Hmm, ceklis garam.",16000,2.624,-22.107126,0.46,0.0,34.418,0.36,0.54,3.529,-1.875,,processed/spk01/064.wav
+spk01,65,centang,Pisang sudah masuk keranjang.,16000,2.027,-19.899132,0.556,0.0,33.149,0.15,0.22,5.488,0.375,,processed/spk01/065.wav
+spk01,66,centang,Kangkung dua ikat udah dapat.,16000,2.795,-22.006645,0.714,0.0,35.368,0.71,0.57,6.04,1.01,,processed/spk01/066.wav
+spk01,67,centang,"Sudah ambil bawang bombay, jahe, dan tepung terigu.",16000,3.883,-21.382866,0.665,0.0,31.368,0.74,0.4,5.882,0.829,,processed/spk01/067.wav
+spk01,68,centang,"Gula merah, santan, dan mentega udah semua.",16000,3.307,-20.958736,0.532,0.0,31.866,0.44,0.27,5.426,0.305,,processed/spk01/068.wav
+spk01,69,centang,"Udang, ikan, dan daging sapi sudah di troli.",16000,3.051,-20.586895,0.672,0.0,34.091,0.25,0.44,5.983,0.944,,processed/spk01/069.wav
+spk01,70,centang,"Centang jeruk, apel, dan semangka.",16000,2.837,-21.261465,0.77,0.0,35.013,0.62,0.47,5.78,0.711,,processed/spk01/070.wav
+spk01,71,hapus,Hapus sawi sama brokoli.,16000,2.624,-20.203512,0.925,0.0,34.996,0.51,0.35,5.172,0.013,,processed/spk01/071.wav
+spk01,72,hapus,"Nggak jadi beli buncis, kol, dan timun.",16000,3.136,-18.874973,0.87,0.0,37.058,0.48,0.68,5.612,0.518,,processed/spk01/072.wav
+spk01,73,hapus,Batal beli kunyit sama kecap asin.,16000,2.603,-20.509356,0.766,0.0,36.464,0.02,0.41,5.581,0.483,ucapan mepet di awal,processed/spk01/073.wav
+spk01,74,hapus,Hapus tepung beras dari daftar.,16000,2.56,-21.892021,0.562,0.0,35.835,0.29,0.58,5.988,0.95,,processed/spk01/074.wav
+spk01,75,hapus,Gak usah beli sirup sama saus sambal.,16000,3.029,-19.75322,0.796,0.0,30.273,0.4,0.46,5.581,0.483,,processed/spk01/075.wav
+spk01,76,hapus,"Eh, hapus sabun cuci piring dan tisu.",16000,2.901,-20.23078,0.974,0.0,34.748,0.14,0.41,5.15,-0.013,,processed/spk01/076.wav
+spk01,77,hapus,Batal air mineral sama jus jeruk.,16000,2.688,-20.361156,0.857,0.0,32.662,0.33,0.54,6.111,1.091,,processed/spk01/077.wav
+spk01,78,hapus,"Hapus susu, bawang putih, dan telur.",16000,3.029,-21.098318,0.961,0.0,35.143,0.52,0.69,6.111,1.091,,processed/spk01/078.wav
+spk01,79,hapus,"Nggak jadi beli ayam, tahu, dan bawang merah.",16000,3.221,-20.434305,0.824,0.0,36.694,0.59,0.42,6.393,1.415,,processed/spk01/079.wav
+spk01,80,hapus,"Eh, batal beli cabai.",16000,2.197,-21.119806,0.739,0.0,38.925,0.56,0.34,5.469,0.353,,processed/spk01/080.wav
+spk02,1,tambah,Tolong catat susu.,16000,2.283,-23.015272,0.452,0.0,33.101,0.42,0.1,3.448,-1.28,,processed/spk02/001.wav
+spk02,2,tambah,Beli telur sama ikan.,16000,2.347,-21.419527,0.414,0.0,25.566,0.18,0.29,4.301,-0.302,,processed/spk02/002.wav
+spk02,3,tambah,Catat bayam sama udang.,16000,2.197,-23.054647,0.469,0.0,25.344,0.21,0.27,4.706,0.162,,processed/spk02/003.wav
+spk02,4,tambah,Tambah roti sama sirup ke daftar belanja.,16000,3.563,-23.666988,0.436,0.0,28.425,0.49,0.31,5.109,0.624,akhir mendadak/terpotong,processed/spk02/004.wav
+spk02,5,tambah,Jangan lupa cabe sama tisu.,16000,2.88,-22.378843,0.465,0.0,30.077,0.33,0.18,4.255,-0.355,,processed/spk02/005.wav
+spk02,6,tambah,"Tolong catat susu, bayam, telur, dan roti.",16000,3.776,-19.665443,0.54,0.0,24.735,0.34,0.13,3.951,-0.703,,processed/spk02/006.wav
+spk02,7,tambah,"Beli tomat, wortel, dan daging sapi.",16000,3.648,-21.200178,0.498,0.0,27.234,0.27,0.42,3.741,-0.944,,processed/spk02/007.wav
+spk02,8,tambah,"Tambahin tempe, tahu, dan kentang.",16000,3.051,-23.6742,0.401,0.0,23.658,0.31,0.18,3.937,-0.72,,processed/spk02/008.wav
+spk02,9,tambah,"Mau beli bawang merah, bawang putih, dan cabai.",16000,4.501,-24.371397,0.319,0.0,20.827,0.44,0.48,3.933,-0.725,,processed/spk02/009.wav
+spk02,10,tambah,"Catat ayam, kangkung, dan jeruk.",16000,3.285,-22.931515,0.444,0.0,27.769,0.23,0.48,3.516,-1.203,,processed/spk02/010.wav
+spk02,11,tambah,Besok beli beras sama minyak goreng.,16000,3.029,-22.16803,0.44,0.0,22.665,0.27,0.17,4.669,0.12,,processed/spk02/011.wav
+spk02,12,tambah,Masukin gula pasir sama gula merah ke list.,16000,3.819,-22.122238,0.463,0.0,21.366,0.23,0.33,4.63,0.074,akhir mendadak/terpotong,processed/spk02/012.wav
+spk02,13,tambah,Jangan lupa kecap manis dan garam.,16000,2.752,-23.245358,0.451,0.0,22.93,0.28,0.29,5.093,0.605,,processed/spk02/013.wav
+spk02,14,tambah,Beli mie instan lima bungkus.,16000,2.603,-21.291256,0.462,0.0,36.103,0.3,0.22,4.369,-0.225,,processed/spk02/014.wav
+spk02,15,tambah,Catat telur sekilo.,16000,1.835,-25.411015,0.403,0.0,30.234,0.37,0.2,5.645,1.238,,processed/spk02/015.wav
+spk02,16,tambah,Tambahin minyak goreng dua liter sama santan.,16000,3.456,-23.09191,0.389,0.0,27.232,0.39,0.17,4.861,0.34,,processed/spk02/016.wav
+spk02,17,tambah,Beli bayam dua ikat dan tomat setengah kilo.,16000,3.627,-22.091255,0.455,0.0,24.995,0.29,0.36,5.068,0.576,,processed/spk02/017.wav
+spk02,18,tambah,Jangan lupa bawang merah satu ons sama tepung beras.,16000,4.48,-24.064785,0.374,0.0,24.787,0.18,0.47,4.462,-0.118,,processed/spk02/018.wav
+spk02,19,tambah,Catat pisang satu sisir sama semangka.,16000,3.115,-25.568869,0.427,0.0,27.35,0.4,0.18,5.179,0.704,,processed/spk02/019.wav
+spk02,20,tambah,Tambah susu tiga kotak sama apel.,16000,3.221,-24.114952,0.451,0.0,24.872,0.5,0.23,4.858,0.336,,processed/spk02/020.wav
+spk02,21,tambah,"Eh, tolong catat teh celup dan bawang bombay.",16000,4.48,-24.319876,0.455,0.0,25.875,0.24,0.21,3.242,-1.517,,processed/spk02/021.wav
+spk02,22,tambah,"Oh iya, beli sabun cuci piring sama saus sambal.",16000,4.288,-23.762877,0.548,0.0,27.769,0.39,0.38,4.571,0.007,,processed/spk02/022.wav
+spk02,23,tambah,"Apa ya, tambahin tepung terigu sama mentega.",16000,3.84,-23.18415,0.462,0.0,27.09,0.42,0.0,4.706,0.162,akhir mendadak/terpotong,processed/spk02/023.wav
+spk02,24,tambah,"Hmm, catat santan, tepung beras, dan gula merah.",16000,4.16,-25.630093,0.414,0.0,24.909,0.43,0.39,4.518,-0.054,,processed/spk02/024.wav
+spk02,25,tambah,"Stok habis, perlu tisu, air mineral, dan kopi.",16000,4.373,-26.090672,0.524,0.0,24.973,0.3,0.4,3.836,-0.836,,processed/spk02/025.wav
+spk02,26,tambah,"Beli daging sapi, udang, dan ikan.",16000,3.413,-22.958286,0.536,0.0,21.361,0.47,0.45,4.453,-0.128,akhir mendadak/terpotong,processed/spk02/026.wav
+spk02,27,tambah,"Tambahin kopi, teh celup, gula pasir, dan susu.",16000,4.267,-25.546665,0.441,0.0,25.816,0.39,0.39,4.323,-0.278,,processed/spk02/027.wav
+spk02,28,tambah,"Catat jahe, kunyit, dan bawang bombay.",16000,3.797,-24.147251,0.376,0.0,25.273,0.63,0.32,3.887,-0.777,,processed/spk02/028.wav
+spk02,29,tambah,"Beli apel, pisang, jeruk, dan semangka.",16000,3.84,-25.1078,0.391,0.0,25.044,0.12,0.26,3.488,-1.234,,processed/spk02/029.wav
+spk02,30,tambah,"Daftar belanja hari ini susu, roti, mentega, telur, dan sabun cuci piring.",16000,5.739,-22.80891,0.501,0.0,26.721,0.31,0.3,4.892,0.375,,processed/spk02/030.wav
+spk02,31,tambah,"Tolong catat sawi, brokoli, buncis, kol, dan timun.",16000,4.8,-23.340504,0.446,0.0,26.223,0.3,0.27,3.563,-1.149,,processed/spk02/031.wav
+spk02,32,tambah,"Beli ayam, tahu, tempe, bawang putih, cabai, dan kecap asin.",16000,5.739,-23.849892,0.423,0.0,31.471,0.13,0.7,3.885,-0.779,,processed/spk02/032.wav
+spk02,33,tambah,"Jangan lupa saus sambal, jus jeruk, sirup, dan telur puyuh.",16000,5.12,-20.709265,0.5,0.0,35.737,0.49,0.75,4.404,-0.184,,processed/spk02/033.wav
+spk02,34,tambah,"Catat kecap manis, kecap asin, garam, kunyit, dan jahe.",16000,5.461,-21.514444,0.485,0.0,32.732,0.4,0.36,3.632,-1.069,,processed/spk02/034.wav
+spk02,35,tambah,"Tambahin wortel, kentang, tomat, bayam, dan kangkung.",16000,4.949,-23.25329,0.502,0.0,32.561,0.5,0.21,3.318,-1.43,,processed/spk02/035.wav
+spk02,36,tambah,"Beli beras lima kilo, minyak goreng dua liter, gula pasir sekilo, dan telur sepuluh butir.",16000,7.04,-20.538357,0.56,0.0,30.544,0.29,0.13,4.545,-0.022,,processed/spk02/036.wav
+spk02,37,tambah,"Mau beli bayem, sawi, sama brokoli.",16000,3.029,-20.912733,0.489,0.0,25.386,0.19,0.28,4.724,0.183,,processed/spk02/037.wav
+spk02,38,tambah,"Catat buncis, kol, timun, dan telur puyuh.",16000,4.117,-20.467081,0.574,0.0,36.195,0.34,0.29,3.458,-1.269,,processed/spk02/038.wav
+spk02,39,tambah,Tambah mie instan dua dus sama tepung terigu.,16000,3.392,-21.095932,0.496,0.0,31.206,0.12,0.25,4.667,0.117,,processed/spk02/039.wav
+spk02,40,tambah,"Beli air mineral, susu kotak, dan jus jeruk.",16000,3.669,-21.14829,0.617,0.0,35.025,0.33,0.37,4.746,0.207,,processed/spk02/040.wav
+spk02,41,centang,Susu sudah diambil.,16000,1.664,-18.837866,0.535,0.0,34.962,0.23,0.2,4.959,0.451,,processed/spk02/041.wav
+spk02,42,centang,Udah dapat telor.,16000,1.707,-20.109861,0.626,0.0,43.325,0.27,0.29,5.31,0.854,,processed/spk02/042.wav
+spk02,43,centang,Bayam masuk keranjang.,16000,1.664,-20.75436,0.581,0.0,29.462,0.21,0.11,5.303,0.846,,processed/spk02/043.wav
+spk02,44,centang,Ceklis roti.,16000,1.707,-21.76867,0.573,0.0,38.979,0.23,0.69,5.195,0.722,,processed/spk02/044.wav
+spk02,45,centang,Centang tomat.,16000,1.941,-21.73162,0.637,0.0,39.075,0.38,0.77,5.195,0.722,,processed/spk02/045.wav
+spk02,46,centang,Sudah ambil wortel.,16000,2.197,-20.66621,0.562,0.0,36.475,0.49,0.58,5.405,0.963,,processed/spk02/046.wav
+spk02,47,centang,Tempe udah.,16000,1.515,-20.3791,0.641,0.0,41.577,0.4,0.37,5.556,1.136,,processed/spk02/047.wav
+spk02,48,centang,Tahu sudah dapat.,16000,1.536,-20.529507,0.621,0.0,43.688,0.19,0.32,5.941,1.577,,processed/spk02/048.wav
+spk02,49,centang,Cabai sudah di troli.,16000,1.771,-20.29081,0.556,0.0,39.215,0.34,0.29,6.25,1.932,,processed/spk02/049.wav
+spk02,50,centang,"Oke, kentang beres.",16000,2.411,-22.029943,0.512,0.0,34.94,0.14,0.72,3.922,-0.737,,processed/spk02/050.wav
+spk02,51,centang,Ceklis roti sama tomat.,16000,2.155,-20.512247,0.543,0.0,34.715,0.14,0.33,4.819,0.292,,processed/spk02/051.wav
+spk02,52,centang,Susu dan telur sudah diambil.,16000,2.176,-17.45486,0.598,0.0,38.421,0.29,0.17,5.294,0.836,,processed/spk02/052.wav
+spk02,53,centang,Udah dapat bayam sama wortel.,16000,3.029,-20.828917,0.564,0.0,34.387,0.22,0.38,4.149,-0.476,,processed/spk02/053.wav
+spk02,54,centang,"Centang ayam, tahu, dan tempe.",16000,2.944,-20.097385,0.581,0.0,37.004,0.28,0.28,3.814,-0.861,,processed/spk02/054.wav
+spk02,55,centang,Bawang merah masuk keranjang.,16000,2.027,-20.105715,0.578,0.0,37.858,0.25,0.23,5.882,1.51,,processed/spk02/055.wav
+spk02,56,centang,Minyak goreng sudah diambil.,16000,2.347,-18.474964,0.595,0.0,40.435,0.32,0.45,5.128,0.646,,processed/spk02/056.wav
+spk02,57,centang,Gula pasir udah dapat.,16000,1.728,-18.845778,0.599,0.0,35.369,0.14,0.37,6.667,2.409,,processed/spk02/057.wav
+spk02,58,centang,Beras sudah di troli.,16000,1.728,-19.132906,0.623,0.0,35.433,0.17,0.24,5.385,0.94,,processed/spk02/058.wav
+spk02,59,centang,Mie instan masuk keranjang.,16000,2.411,-19.847597,0.571,0.0,34.262,0.16,0.45,4.494,-0.081,,processed/spk02/059.wav
+spk02,60,centang,Kecap manis sudah diambil.,16000,2.027,-17.799606,0.604,0.0,41.755,0.32,0.09,5.0,0.499,,processed/spk02/060.wav
+spk02,61,centang,"Eh, telur puyuh udah dapat.",16000,2.24,-18.654062,0.638,0.0,38.577,0.16,0.39,5.389,0.945,,processed/spk02/061.wav
+spk02,62,centang,"Oh iya, bawang putih sudah diambil.",16000,2.88,-18.213861,0.652,0.0,36.469,0.24,0.19,4.527,-0.044,,processed/spk02/062.wav
+spk02,63,centang,"Nah, kopi sama teh celup beres.",16000,3.136,-19.758656,0.71,0.0,39.009,0.51,0.39,4.505,-0.069,,processed/spk02/063.wav
+spk02,64,centang,"Hmm, ceklis garam.",16000,2.24,-19.650812,0.671,0.0,36.879,0.14,0.27,3.315,-1.433,,processed/spk02/064.wav
+spk02,65,centang,Pisang sudah masuk keranjang.,16000,2.347,-18.851292,0.653,0.0,37.77,0.48,0.12,5.202,0.731,,processed/spk02/065.wav
+spk02,66,centang,Kangkung dua ikat udah dapat.,16000,2.709,-18.70419,0.624,0.0,34.523,0.35,0.32,4.455,-0.125,,processed/spk02/066.wav
+spk02,67,centang,"Sudah ambil bawang bombay, jahe, dan tepung terigu.",16000,4.117,-17.78324,0.684,0.0,35.424,0.31,0.28,4.558,-0.007,,processed/spk02/067.wav
+spk02,68,centang,"Gula merah, santan, dan mentega udah semua.",16000,3.605,-18.235613,0.694,0.0,36.174,0.25,0.33,4.651,0.099,,processed/spk02/068.wav
+spk02,69,centang,"Udang, ikan, dan daging sapi sudah di troli.",16000,3.861,-18.957504,0.667,0.0,35.469,0.32,0.24,4.268,-0.34,,processed/spk02/069.wav
+spk02,70,centang,"Centang jeruk, apel, dan semangka.",16000,2.944,-20.645407,0.716,0.0,36.003,0.1,0.24,3.876,-0.79,,processed/spk02/070.wav
+spk02,71,hapus,Hapus sawi sama brokoli.,16000,2.176,-19.930277,0.565,0.0,35.072,0.2,0.28,5.357,0.908,,processed/spk02/071.wav
+spk02,72,hapus,"Nggak jadi beli buncis, kol, dan timun.",16000,3.2,-18.26054,0.601,0.0,21.158,0.22,0.29,4.12,-0.51,,processed/spk02/072.wav
+spk02,73,hapus,Batal beli kunyit sama kecap asin.,16000,3.2,-19.53272,0.654,0.0,32.921,0.52,0.43,5.381,0.936,,processed/spk02/073.wav
+spk02,74,hapus,Hapus tepung beras dari daftar.,16000,2.155,-19.414427,0.615,0.0,33.212,0.24,0.22,5.988,1.631,,processed/spk02/074.wav
+spk02,75,hapus,Gak usah beli sirup sama saus sambal.,16000,3.115,-17.811678,0.684,0.0,35.214,0.51,0.27,5.195,0.722,,processed/spk02/075.wav
+spk02,76,hapus,"Eh, hapus sabun cuci piring dan tisu.",16000,3.797,-21.628681,0.626,0.0,35.152,0.49,0.35,4.082,-0.554,,processed/spk02/076.wav
+spk02,77,hapus,Batal air mineral sama jus jeruk.,16000,2.56,-17.945383,0.69,0.0,35.34,0.22,0.29,5.419,0.979,,processed/spk02/077.wav
+spk02,78,hapus,"Hapus susu, bawang putih, dan telur.",16000,3.008,-18.226412,0.646,0.0,32.674,0.22,0.1,4.12,-0.51,,processed/spk02/078.wav
+spk02,79,hapus,"Nggak jadi beli ayam, tahu, dan bawang merah.",16000,3.669,-18.319054,0.642,0.0,35.717,0.34,0.22,4.531,-0.039,,processed/spk02/079.wav
+spk02,80,hapus,"Eh, batal beli cabai.",16000,2.56,-20.577238,0.66,0.0,37.52,0.53,0.4,4.348,-0.249,,processed/spk02/080.wav
+spk03,1,tambah,Tolong catat susu.,16000,3.36,-19.985058,0.985,0.0,38.919,1.13,0.93,4.688,-0.569,,processed/spk03/001.wav
+spk03,2,tambah,Beli telur sama ikan.,16000,3.28,-18.911217,0.993,0.002,40.75,0.83,0.96,5.442,0.34,,processed/spk03/002.wav
+spk03,3,tambah,Catat bayam sama udang.,16000,3.519,-19.571531,0.955,0.0,40.82,1.05,0.97,5.405,0.296,,processed/spk03/003.wav
+spk03,4,tambah,Tambah roti sama sirup ke daftar belanja.,16000,3.92,-18.382128,1.0,0.002,40.631,0.82,0.68,5.833,0.811,,processed/spk03/004.wav
+spk03,5,tambah,Jangan lupa cabe sama tisu.,16000,3.2,-21.917637,0.77,0.0,35.468,0.81,0.49,5.319,0.192,,processed/spk03/005.wav
+spk03,6,tambah,"Tolong catat susu, bayam, telur, dan roti.",16000,4.239,-21.821346,0.551,0.0,33.206,0.68,0.48,4.248,-1.098,,processed/spk03/006.wav
+spk03,7,tambah,"Beli tomat, wortel, dan daging sapi.",16000,3.76,-19.44949,0.803,0.0,39.491,0.69,0.74,4.762,-0.479,,processed/spk03/007.wav
+spk03,8,tambah,"Tambahin tempe, tahu, dan kentang.",16000,3.519,-19.2083,0.999,0.004,38.827,0.65,0.47,4.202,-1.154,,processed/spk03/008.wav
+spk03,9,tambah,"Mau beli bawang merah, bawang putih, dan cabai.",16000,3.999,-19.819056,0.663,0.0,35.92,0.64,0.58,5.072,-0.105,,processed/spk03/009.wav
+spk03,10,tambah,"Catat ayam, kangkung, dan jeruk.",16000,3.519,-19.642128,0.955,0.0,38.312,0.83,0.62,4.39,-0.927,,processed/spk03/010.wav
+spk03,11,tambah,Besok beli beras sama minyak goreng.,16000,3.439,-19.471508,0.891,0.0,38.313,0.61,0.7,5.687,0.635,,processed/spk03/011.wav
+spk03,12,tambah,Masukin gula pasir sama gula merah ke list.,16000,4.319,-20.235004,0.649,0.0,37.33,0.72,0.96,5.725,0.681,,processed/spk03/012.wav
+spk03,13,tambah,Jangan lupa kecap manis dan garam.,16000,2.959,-19.566725,0.727,0.0,36.489,0.62,0.38,5.67,0.615,,processed/spk03/013.wav
+spk03,14,tambah,Beli mie instan lima bungkus.,16000,2.88,-19.740551,0.76,0.0,37.413,0.67,0.4,5.028,-0.159,,processed/spk03/014.wav
+spk03,15,tambah,Catat telur sekilo.,16000,2.559,-20.372793,0.853,0.0,43.82,0.72,0.62,5.833,0.811,,processed/spk03/015.wav
+spk03,16,tambah,Tambahin minyak goreng dua liter sama santan.,16000,3.999,-19.265703,0.976,0.0,39.645,0.81,0.47,5.185,0.031,,processed/spk03/016.wav
+spk03,17,tambah,Beli bayam dua ikat dan tomat setengah kilo.,16000,4.08,-18.97958,0.89,0.0,39.042,0.58,0.53,5.085,-0.09,,processed/spk03/017.wav
+spk03,18,tambah,Jangan lupa bawang merah satu ons sama tepung beras.,16000,4.559,-19.68211,0.711,0.0,39.366,0.6,0.6,5.09,-0.084,,processed/spk03/018.wav
+spk03,19,tambah,Catat pisang satu sisir sama semangka.,16000,3.439,-19.601133,0.808,0.0,38.049,0.55,0.53,5.556,0.477,,processed/spk03/019.wav
+spk03,20,tambah,Tambah susu tiga kotak sama apel.,16000,3.519,-19.339317,0.865,0.0,37.084,0.7,0.51,5.24,0.097,,processed/spk03/020.wav
+spk03,21,tambah,"Eh, tolong catat teh celup dan bawang bombay.",16000,4.479,-19.875666,0.987,0.0,39.35,0.85,0.73,4.514,-0.778,,processed/spk03/021.wav
+spk03,22,tambah,"Oh iya, beli sabun cuci piring sama saus sambal.",16000,4.72,-19.70266,0.996,0.001,37.383,0.75,0.7,4.923,-0.285,,processed/spk03/022.wav
+spk03,23,tambah,"Apa ya, tambahin tepung terigu sama mentega.",16000,4.8,-21.745768,0.988,0.0,35.034,0.83,1.11,5.634,0.571,,processed/spk03/023.wav
+spk03,24,tambah,"Hmm, catat santan, tepung beras, dan gula merah.",16000,5.519,-19.709417,0.959,0.0,38.769,0.8,0.95,4.0,-1.397,,processed/spk03/024.wav
+spk03,25,tambah,"Stok habis, perlu tisu, air mineral, dan kopi.",16000,4.72,-19.898216,0.963,0.0,39.149,0.7,0.59,4.106,-1.27,,processed/spk03/025.wav
+spk03,26,tambah,"Beli daging sapi, udang, dan ikan.",16000,3.84,-21.428043,0.717,0.0,35.077,0.68,0.5,4.167,-1.196,,processed/spk03/026.wav
+spk03,27,tambah,"Tambahin kopi, teh celup, gula pasir, dan susu.",16000,4.72,-22.261717,0.609,0.0,36.284,0.92,0.43,4.478,-0.822,,processed/spk03/027.wav
+spk03,28,tambah,"Catat jahe, kunyit, dan bawang bombay.",16000,3.76,-19.879057,0.921,0.0,39.4,0.86,0.43,4.49,-0.807,,processed/spk03/028.wav
+spk03,29,tambah,"Beli apel, pisang, jeruk, dan semangka.",16000,4.399,-19.57016,0.999,0.001,40.098,0.76,0.66,4.054,-1.332,,processed/spk03/029.wav
+spk03,30,tambah,"Daftar belanja hari ini susu, roti, mentega, telur, dan sabun cuci piring.",16000,7.279,-19.118074,0.987,0.0,39.977,0.69,0.77,4.31,-1.023,,processed/spk03/030.wav
+spk03,31,tambah,"Tolong catat sawi, brokoli, buncis, kol, dan timun.",16000,6.239,-20.130625,0.873,0.0,39.085,1.23,0.72,3.513,-1.984,,processed/spk03/031.wav
+spk03,32,tambah,"Beli ayam, tahu, tempe, bawang putih, cabai, dan kecap asin.",16000,6.319,-21.202898,0.619,0.0,34.694,0.86,0.63,3.95,-1.457,,processed/spk03/032.wav
+spk03,33,tambah,"Jangan lupa saus sambal, jus jeruk, sirup, dan telur puyuh.",16000,4.96,-19.131088,0.713,0.0,38.861,0.85,0.45,4.67,-0.589,,processed/spk03/033.wav
+spk03,34,tambah,"Catat kecap manis, kecap asin, garam, kunyit, dan jahe.",16000,5.76,-20.67827,0.989,0.0,37.541,1.07,0.59,4.167,-1.196,,processed/spk03/034.wav
+spk03,35,tambah,"Tambahin wortel, kentang, tomat, bayam, dan kangkung.",16000,5.84,-19.923094,0.982,0.0,38.228,1.04,0.65,3.39,-2.132,,processed/spk03/035.wav
+spk03,36,tambah,"Beli beras lima kilo, minyak goreng dua liter, gula pasir sekilo, dan telur sepuluh butir.",16000,7.679,-18.182213,1.0,0.001,42.052,0.92,0.94,5.172,0.015,,processed/spk03/036.wav
+spk03,37,tambah,"Mau beli bayem, sawi, sama brokoli.",16000,4.239,-19.85885,0.65,0.0,40.666,0.96,0.66,4.615,-0.656,,processed/spk03/037.wav
+spk03,38,tambah,"Catat buncis, kol, timun, dan telur puyuh.",16000,5.279,-19.826252,0.973,0.0,39.05,1.03,0.79,3.488,-2.013,,processed/spk03/038.wav
+spk03,39,tambah,Tambah mie instan dua dus sama tepung terigu.,16000,4.479,-18.751522,0.999,0.003,44.627,1.02,0.61,4.947,-0.256,,processed/spk03/039.wav
+spk03,40,tambah,"Beli air mineral, susu kotak, dan jus jeruk.",16000,4.16,-17.655758,0.887,0.0,39.526,0.82,0.66,5.263,0.125,,processed/spk03/040.wav
+spk03,41,centang,Susu sudah diambil.,16000,2.959,-18.252174,0.965,0.0,45.44,1.13,0.5,4.58,-0.698,,processed/spk03/041.wav
+spk03,42,centang,Udah dapat telor.,16000,2.88,-18.6326,0.994,0.002,46.14,0.98,0.61,4.724,-0.524,,processed/spk03/042.wav
+spk03,43,centang,Bayam masuk keranjang.,16000,2.72,-19.166681,1.0,0.005,40.895,0.7,0.67,5.263,0.125,,processed/spk03/043.wav
+spk03,44,centang,Ceklis roti.,16000,2.8,-20.740227,0.845,0.0,43.757,1.17,0.75,4.651,-0.613,,processed/spk03/044.wav
+spk03,45,centang,Centang tomat.,16000,2.479,-18.943909,0.981,0.0,43.468,0.92,0.64,4.444,-0.862,,processed/spk03/045.wav
+spk03,46,centang,Sudah ambil wortel.,16000,2.559,-16.55823,1.0,0.005,48.059,0.82,0.45,4.724,-0.524,,processed/spk03/046.wav
+spk03,47,centang,Tempe udah.,16000,2.639,-18.934872,0.99,0.0,42.915,0.97,0.74,4.396,-0.92,,processed/spk03/047.wav
+spk03,48,centang,Tahu sudah dapat.,16000,2.8,-19.477484,0.997,0.002,40.919,0.94,0.77,5.607,0.539,,processed/spk03/048.wav
+spk03,49,centang,Cabai sudah di troli.,16000,3.119,-18.503857,0.958,0.0,44.872,0.94,0.8,5.147,-0.015,,processed/spk03/049.wav
+spk03,50,centang,"Oke, kentang beres.",16000,3.039,-19.563717,0.986,0.0,41.791,1.02,0.64,4.412,-0.901,,processed/spk03/050.wav
+spk03,51,centang,Ceklis roti sama tomat.,16000,3.119,-19.95692,0.808,0.0,40.8,0.92,0.81,5.839,0.819,,processed/spk03/051.wav
+spk03,52,centang,Susu dan telur sudah diambil.,16000,3.36,-18.32349,0.986,0.0,43.142,1.01,0.6,5.202,0.051,,processed/spk03/052.wav
+spk03,53,centang,Udah dapat bayam sama wortel.,16000,3.28,-18.850285,0.901,0.0,40.173,0.92,0.71,6.135,1.175,,processed/spk03/053.wav
+spk03,54,centang,"Centang ayam, tahu, dan tempe.",16000,3.999,-19.813637,0.973,0.0,41.734,1.14,0.58,3.982,-1.418,,processed/spk03/054.wav
+spk03,55,centang,Bawang merah masuk keranjang.,16000,3.039,-19.797132,0.993,0.002,39.124,1.05,0.46,5.96,0.964,,processed/spk03/055.wav
+spk03,56,centang,Minyak goreng sudah diambil.,16000,2.959,-18.409786,0.891,0.0,43.882,0.93,0.55,5.479,0.385,,processed/spk03/056.wav
+spk03,57,centang,Gula pasir udah dapat.,16000,3.2,-20.066778,0.81,0.0,41.52,0.92,1.11,6.957,2.164,,processed/spk03/057.wav
+spk03,58,centang,Beras sudah di troli.,16000,2.72,-18.198711,0.983,0.0,43.518,0.87,0.69,6.14,1.181,,processed/spk03/058.wav
+spk03,59,centang,Mie instan masuk keranjang.,16000,3.119,-20.067211,0.998,0.002,42.216,1.0,0.7,5.714,0.668,,processed/spk03/059.wav
+spk03,60,centang,Kecap manis sudah diambil.,16000,2.8,-19.72569,0.841,0.0,39.193,0.97,0.49,6.061,1.085,,processed/spk03/060.wav
+spk03,61,centang,"Eh, telur puyuh udah dapat.",16000,3.039,-18.117361,0.955,0.0,43.691,0.83,0.75,6.25,1.313,,processed/spk03/061.wav
+spk03,62,centang,"Oh iya, bawang putih sudah diambil.",16000,3.28,-19.485909,0.881,0.0,37.948,0.85,0.56,5.946,0.947,,processed/spk03/062.wav
+spk03,63,centang,"Nah, kopi sama teh celup beres.",16000,3.2,-19.504192,0.784,0.0,39.907,0.61,0.56,4.975,-0.222,,processed/spk03/063.wav
+spk03,64,centang,"Hmm, ceklis garam.",16000,3.039,-19.95803,0.79,0.0,40.389,0.95,0.54,3.922,-1.491,,processed/spk03/064.wav
+spk03,65,centang,Pisang sudah masuk keranjang.,16000,2.88,-20.001127,0.846,0.0,38.499,1.02,0.59,7.2,2.457,,processed/spk03/065.wav
+spk03,66,centang,Kangkung dua ikat udah dapat.,16000,2.72,-18.391909,0.977,0.0,43.162,0.64,0.68,6.522,1.64,,processed/spk03/066.wav
+spk03,67,centang,"Sudah ambil bawang bombay, jahe, dan tepung terigu.",16000,4.399,-18.434334,0.877,0.0,41.046,1.11,0.52,5.818,0.793,,processed/spk03/067.wav
+spk03,68,centang,"Gula merah, santan, dan mentega udah semua.",16000,4.08,-18.49118,0.974,0.0,43.32,1.05,0.48,5.534,0.45,,processed/spk03/068.wav
+spk03,69,centang,"Udang, ikan, dan daging sapi sudah di troli.",16000,3.999,-18.743048,0.976,0.0,39.772,0.79,0.5,5.204,0.054,,processed/spk03/069.wav
+spk03,70,centang,"Centang jeruk, apel, dan semangka.",16000,3.599,-19.73052,1.0,0.002,41.292,1.06,0.47,4.878,-0.339,,processed/spk03/070.wav
+spk03,71,hapus,Hapus sawi sama brokoli.,16000,2.72,-18.963764,0.974,0.0,39.508,0.94,0.35,6.383,1.473,,processed/spk03/071.wav
+spk03,72,hapus,"Nggak jadi beli buncis, kol, dan timun.",16000,3.2,-18.669628,0.837,0.0,41.033,0.69,0.28,4.977,-0.22,,processed/spk03/072.wav
+spk03,73,hapus,Batal beli kunyit sama kecap asin.,16000,3.92,-20.438654,0.963,0.0,39.202,1.04,0.7,5.556,0.477,,processed/spk03/073.wav
+spk03,74,hapus,Hapus tepung beras dari daftar.,16000,2.8,-19.30163,0.817,0.0,41.85,0.59,0.69,6.667,1.815,,processed/spk03/074.wav
+spk03,75,hapus,Gak usah beli sirup sama saus sambal.,16000,3.36,-17.748096,0.993,0.004,41.562,0.89,0.47,6.061,1.085,,processed/spk03/075.wav
+spk03,76,hapus,"Eh, hapus sabun cuci piring dan tisu.",16000,3.519,-18.984179,0.969,0.0,39.084,0.95,0.3,5.333,0.209,,processed/spk03/076.wav
+spk03,77,hapus,Batal air mineral sama jus jeruk.,16000,3.28,-18.375816,1.0,0.006,41.573,0.91,0.59,6.25,1.313,,processed/spk03/077.wav
+spk03,78,hapus,"Hapus susu, bawang putih, dan telur.",16000,3.519,-19.328955,1.0,0.014,42.612,0.74,0.74,5.446,0.344,,processed/spk03/078.wav
+spk03,79,hapus,"Nggak jadi beli ayam, tahu, dan bawang merah.",16000,3.92,-18.66135,0.909,0.0,40.346,0.84,0.57,5.622,0.557,,processed/spk03/079.wav
+spk03,80,hapus,"Eh, batal beli cabai.",16000,2.88,-19.286846,0.958,0.0,40.366,0.96,0.48,4.93,-0.277,,processed/spk03/080.wav
+spk04,1,tambah,Tolong catat susu.,16000,2.7,-32.202583,0.287,0.0,39.661,1.02,0.54,5.357,1.23,terlalu pelan (-32 dBFS),processed/spk04/001.wav
+spk04,2,tambah,Beli telur sama ikan.,16000,2.96,-32.119728,0.208,0.0,39.224,0.82,0.35,4.52,-0.73,terlalu pelan (-32 dBFS),processed/spk04/002.wav
+spk04,3,tambah,Catat bayam sama udang.,16000,3.147,-32.18027,0.278,0.0,43.008,0.8,0.64,4.734,-0.229,terlalu pelan (-32 dBFS),processed/spk04/003.wav
+spk04,4,tambah,Tambah roti sama sirup ke daftar belanja.,16000,3.86,-31.692535,0.314,0.0,42.827,0.69,0.5,5.283,1.056,terlalu pelan (-32 dBFS),processed/spk04/004.wav
+spk04,5,tambah,Jangan lupa cabe sama tisu.,16000,3.56,-32.63961,0.238,0.0,44.153,0.93,0.58,4.926,0.221,terlalu pelan (-33 dBFS),processed/spk04/005.wav
+spk04,6,tambah,"Tolong catat susu, bayam, telur, dan roti.",16000,4.04,-31.303179,0.248,0.0,43.321,0.89,0.28,4.561,-0.632,terlalu pelan (-31 dBFS),processed/spk04/006.wav
+spk04,7,tambah,"Beli tomat, wortel, dan daging sapi.",16000,3.8,-31.586533,0.26,0.0,41.321,0.92,0.5,4.661,-0.399,terlalu pelan (-32 dBFS),processed/spk04/007.wav
+spk04,8,tambah,"Tambahin tempe, tahu, dan kentang.",16000,3.68,-32.473915,0.277,0.0,43.1,0.93,0.45,4.386,-1.043,terlalu pelan (-32 dBFS),processed/spk04/008.wav
+spk04,9,tambah,"Mau beli bawang merah, bawang putih, dan cabai.",16000,4.24,-30.268486,0.253,0.0,43.193,0.8,0.61,4.982,0.352,terlalu pelan (-30 dBFS),processed/spk04/009.wav
+spk04,10,tambah,"Catat ayam, kangkung, dan jeruk.",16000,3.86,-32.304768,0.302,0.0,45.915,0.98,0.76,4.286,-1.278,terlalu pelan (-32 dBFS),processed/spk04/010.wav
+spk04,11,tambah,Besok beli beras sama minyak goreng.,16000,3.733,-31.506872,0.271,0.0,45.047,0.98,0.62,5.687,2.002,terlalu pelan (-32 dBFS),processed/spk04/011.wav
+spk04,12,tambah,Masukin gula pasir sama gula merah ke list.,16000,4.107,-31.46076,0.298,0.0,43.531,0.58,0.57,5.102,0.633,terlalu pelan (-31 dBFS),processed/spk04/012.wav
+spk04,13,tambah,Jangan lupa kecap manis dan garam.,16000,3.52,-31.874191,0.37,0.0,43.467,0.84,0.46,5.0,0.394,terlalu pelan (-32 dBFS),processed/spk04/013.wav
+spk04,14,tambah,Beli mie instan lima bungkus.,16000,3.36,-31.979008,0.198,0.0,43.665,0.82,0.72,5.0,0.394,terlalu pelan (-32 dBFS),processed/spk04/014.wav
+spk04,15,tambah,Catat telur sekilo.,16000,2.96,-32.918266,0.275,0.0,43.978,1.05,0.65,5.645,1.904,terlalu pelan (-33 dBFS),processed/spk04/015.wav
+spk04,16,tambah,Tambahin minyak goreng dua liter sama santan.,16000,3.9,-30.737835,0.284,0.0,42.957,0.79,0.31,5.036,0.478,terlalu pelan (-31 dBFS),processed/spk04/016.wav
+spk04,17,tambah,Beli bayam dua ikat dan tomat setengah kilo.,16000,3.84,-30.989191,0.225,0.0,43.285,0.71,0.5,5.747,2.142,terlalu pelan (-31 dBFS),processed/spk04/017.wav
+spk04,18,tambah,Jangan lupa bawang merah satu ons sama tepung beras.,16000,4.44,-30.593868,0.263,0.0,43.802,0.9,0.61,5.842,2.364,terlalu pelan (-31 dBFS),processed/spk04/018.wav
+spk04,19,tambah,Catat pisang satu sisir sama semangka.,16000,4.18,-32.168297,0.314,0.0,43.13,1.03,0.4,4.762,-0.163,terlalu pelan (-32 dBFS),processed/spk04/019.wav
+spk04,20,tambah,Tambah susu tiga kotak sama apel.,16000,3.74,-31.44122,0.306,0.0,45.801,0.97,0.59,5.556,1.694,terlalu pelan (-31 dBFS),processed/spk04/020.wav
+spk04,21,tambah,"Eh, tolong catat teh celup dan bawang bombay.",16000,4.26,-30.225899,0.317,0.0,43.019,1.01,0.49,4.745,-0.204,terlalu pelan (-30 dBFS),processed/spk04/021.wav
+spk04,22,tambah,"Oh iya, beli sabun cuci piring sama saus sambal.",16000,4.98,-30.449966,0.292,0.0,44.362,0.99,0.47,4.571,-0.609,terlalu pelan (-30 dBFS),processed/spk04/022.wav
+spk04,23,tambah,"Apa ya, tambahin tepung terigu sama mentega.",16000,5.173,-31.02275,0.398,0.0,44.835,1.23,0.67,4.923,0.214,terlalu pelan (-31 dBFS),processed/spk04/023.wav
+spk04,24,tambah,"Hmm, catat santan, tepung beras, dan gula merah.",16000,4.62,-30.89179,0.295,0.0,43.784,0.86,0.53,4.673,-0.371,terlalu pelan (-31 dBFS),processed/spk04/024.wav
+spk04,25,tambah,"Stok habis, perlu tisu, air mineral, dan kopi.",16000,4.7,-29.50182,0.418,0.0,44.526,0.99,0.47,4.348,-1.132,terlalu pelan (-30 dBFS),processed/spk04/025.wav
+spk04,26,tambah,"Beli daging sapi, udang, dan ikan.",16000,3.84,-29.743088,0.236,0.0,45.584,0.69,0.63,4.4,-1.01,terlalu pelan (-30 dBFS),processed/spk04/026.wav
+spk04,27,tambah,"Tambahin kopi, teh celup, gula pasir, dan susu.",16000,4.54,-29.541971,0.409,0.0,46.175,0.86,0.35,4.532,-0.702,terlalu pelan (-30 dBFS),processed/spk04/027.wav
+spk04,28,tambah,"Catat jahe, kunyit, dan bawang bombay.",16000,4.2,-29.434183,0.453,0.0,45.905,0.87,0.93,4.622,-0.491,terlalu pelan (-29 dBFS),processed/spk04/028.wav
+spk04,29,tambah,"Beli apel, pisang, jeruk, dan semangka.",16000,4.3,-30.266838,0.313,0.0,46.419,0.82,0.58,4.167,-1.556,terlalu pelan (-30 dBFS),processed/spk04/029.wav
+spk04,30,tambah,"Daftar belanja hari ini susu, roti, mentega, telur, dan sabun cuci piring.",16000,6.987,-30.05642,0.389,0.0,45.305,1.01,0.45,4.537,-0.689,terlalu pelan (-30 dBFS),processed/spk04/030.wav
+spk04,31,tambah,"Tolong catat sawi, brokoli, buncis, kol, dan timun.",16000,5.0,-29.063267,0.361,0.0,46.469,0.66,0.47,3.896,-2.189,terlalu pelan (-29 dBFS),processed/spk04/031.wav
+spk04,32,tambah,"Beli ayam, tahu, tempe, bawang putih, cabai, dan kecap asin.",16000,6.0,-30.199049,0.349,0.0,44.288,0.82,0.3,3.909,-2.158,terlalu pelan (-30 dBFS),processed/spk04/032.wav
+spk04,33,tambah,"Jangan lupa saus sambal, jus jeruk, sirup, dan telur puyuh.",16000,5.333,-29.018461,0.43,0.0,46.962,1.03,0.57,4.582,-0.584,terlalu pelan (-29 dBFS),processed/spk04/033.wav
+spk04,34,tambah,"Catat kecap manis, kecap asin, garam, kunyit, dan jahe.",16000,5.82,-30.323637,0.488,0.0,44.581,1.2,0.54,4.187,-1.508,terlalu pelan (-30 dBFS),processed/spk04/034.wav
+spk04,35,tambah,"Tambahin wortel, kentang, tomat, bayam, dan kangkung.",16000,5.46,-30.362404,0.378,0.0,44.886,1.07,0.58,3.694,-2.662,terlalu pelan (-30 dBFS),processed/spk04/035.wav
+spk04,36,tambah,"Beli beras lima kilo, minyak goreng dua liter, gula pasir sekilo, dan telur sepuluh butir.",16000,7.093,-28.525026,0.401,0.0,44.695,0.76,0.56,5.217,0.903,,processed/spk04/036.wav
+spk04,37,tambah,"Mau beli bayem, sawi, sama brokoli.",16000,4.213,-29.521835,0.333,0.0,38.289,0.93,0.78,4.839,0.017,terlalu pelan (-30 dBFS),processed/spk04/037.wav
+spk04,38,tambah,"Catat buncis, kol, timun, dan telur puyuh.",16000,4.66,-28.965109,0.462,0.0,41.355,1.27,0.58,4.301,-1.242,terlalu pelan (-29 dBFS),processed/spk04/038.wav
+spk04,39,tambah,Tambah mie instan dua dus sama tepung terigu.,16000,4.46,-29.562996,0.487,0.0,39.374,1.01,0.67,5.072,0.564,terlalu pelan (-30 dBFS),processed/spk04/039.wav
+spk04,40,tambah,"Beli air mineral, susu kotak, dan jus jeruk.",16000,4.2,-28.385586,0.382,0.0,41.092,0.78,0.61,5.018,0.436,,processed/spk04/040.wav
+spk04,41,centang,Susu sudah diambil.,16000,2.72,-29.617256,0.282,0.0,41.577,0.97,0.49,4.839,0.017,terlalu pelan (-30 dBFS),processed/spk04/041.wav
+spk04,42,centang,Udah dapat telor.,16000,2.62,-28.199997,0.422,0.0,43.032,0.89,0.56,5.217,0.903,,processed/spk04/042.wav
+spk04,43,centang,Bayam masuk keranjang.,16000,2.64,-28.740728,0.36,0.0,39.871,0.86,0.35,4.965,0.311,terlalu pelan (-29 dBFS),processed/spk04/043.wav
+spk04,44,centang,Ceklis roti.,16000,2.56,-31.5409,0.324,0.0,43.144,0.98,0.7,4.651,-0.422,terlalu pelan (-32 dBFS),processed/spk04/044.wav
+spk04,45,centang,Centang tomat.,16000,2.507,-29.255705,0.543,0.0,40.856,1.04,0.62,4.819,-0.029,terlalu pelan (-29 dBFS),processed/spk04/045.wav
+spk04,46,centang,Sudah ambil wortel.,16000,2.78,-30.176956,0.309,0.0,38.939,0.8,0.68,4.688,-0.337,terlalu pelan (-30 dBFS),processed/spk04/046.wav
+spk04,47,centang,Tempe udah.,16000,2.58,-31.350271,0.33,0.0,39.611,0.91,0.78,4.598,-0.547,terlalu pelan (-31 dBFS),processed/spk04/047.wav
+spk04,48,centang,Tahu sudah dapat.,16000,2.667,-29.337845,0.468,0.0,40.089,0.74,0.74,5.128,0.694,terlalu pelan (-29 dBFS),processed/spk04/048.wav
+spk04,49,centang,Cabai sudah di troli.,16000,2.98,-28.228764,0.347,0.0,40.801,0.76,0.72,4.73,-0.238,,processed/spk04/049.wav
+spk04,50,centang,"Oke, kentang beres.",16000,2.72,-30.384033,0.434,0.0,39.732,0.8,0.61,4.651,-0.422,terlalu pelan (-30 dBFS),processed/spk04/050.wav
+spk04,51,centang,Ceklis roti sama tomat.,16000,3.26,-30.181381,0.349,0.0,38.541,0.92,0.71,4.969,0.321,terlalu pelan (-30 dBFS),processed/spk04/051.wav
+spk04,52,centang,Susu dan telur sudah diambil.,16000,3.32,-27.679218,0.367,0.0,43.122,0.92,0.63,5.143,0.728,,processed/spk04/052.wav
+spk04,53,centang,Udah dapat bayam sama wortel.,16000,3.56,-27.676662,0.379,0.0,41.23,0.85,0.68,4.975,0.336,,processed/spk04/053.wav
+spk04,54,centang,"Centang ayam, tahu, dan tempe.",16000,4.053,-29.911156,0.441,0.0,40.311,1.12,0.65,3.982,-1.988,terlalu pelan (-30 dBFS),processed/spk04/054.wav
+spk04,55,centang,Bawang merah masuk keranjang.,16000,3.2,-27.34439,0.554,0.0,41.591,0.79,0.7,5.325,1.156,,processed/spk04/055.wav
+spk04,56,centang,Minyak goreng sudah diambil.,16000,3.093,-29.233847,0.352,0.0,39.335,0.84,0.44,4.469,-0.848,terlalu pelan (-29 dBFS),processed/spk04/056.wav
+spk04,57,centang,Gula pasir udah dapat.,16000,3.04,-27.985672,0.484,0.0,40.076,0.9,0.57,5.161,0.771,,processed/spk04/057.wav
+spk04,58,centang,Beras sudah di troli.,16000,3.18,-28.68765,0.404,0.0,40.762,0.86,0.9,5.0,0.394,terlalu pelan (-29 dBFS),processed/spk04/058.wav
+spk04,59,centang,Mie instan masuk keranjang.,16000,3.38,-29.659014,0.368,0.0,39.731,0.89,0.7,4.52,-0.73,terlalu pelan (-30 dBFS),processed/spk04/059.wav
+spk04,60,centang,Kecap manis sudah diambil.,16000,3.38,-28.571167,0.57,0.0,41.362,0.9,0.73,4.624,-0.485,,processed/spk04/060.wav
+spk04,61,centang,"Eh, telur puyuh udah dapat.",16000,3.26,-27.53937,0.476,0.0,41.486,0.92,0.56,5.114,0.66,,processed/spk04/061.wav
+spk04,62,centang,"Oh iya, bawang putih sudah diambil.",16000,3.96,-28.70918,0.327,0.0,40.681,0.85,0.59,4.4,-1.01,terlalu pelan (-29 dBFS),processed/spk04/062.wav
+spk04,63,centang,"Nah, kopi sama teh celup beres.",16000,3.48,-29.125826,0.353,0.0,39.414,0.76,0.65,4.878,0.109,terlalu pelan (-29 dBFS),processed/spk04/063.wav
+spk04,64,centang,"Hmm, ceklis garam.",16000,2.76,-28.875023,0.405,0.0,41.094,0.74,0.45,3.871,-2.248,terlalu pelan (-29 dBFS),processed/spk04/064.wav
+spk04,65,centang,Pisang sudah masuk keranjang.,16000,3.06,-27.928986,0.446,0.0,40.721,0.95,0.43,5.422,1.381,,processed/spk04/065.wav
+spk04,66,centang,Kangkung dua ikat udah dapat.,16000,3.8,-27.908184,0.459,0.0,43.103,1.38,0.71,5.325,1.156,,processed/spk04/066.wav
+spk04,67,centang,"Sudah ambil bawang bombay, jahe, dan tepung terigu.",16000,4.62,-26.574697,0.434,0.0,41.535,0.81,0.63,5.063,0.542,,processed/spk04/067.wav
+spk04,68,centang,"Gula merah, santan, dan mentega udah semua.",16000,4.38,-27.703518,0.432,0.0,39.099,0.86,0.58,4.795,-0.087,,processed/spk04/068.wav
+spk04,69,centang,"Udang, ikan, dan daging sapi sudah di troli.",16000,4.56,-28.070724,0.347,0.0,40.574,0.96,0.72,4.895,0.149,,processed/spk04/069.wav
+spk04,70,centang,"Centang jeruk, apel, dan semangka.",16000,3.66,-27.12486,0.502,0.0,42.114,0.84,0.47,4.292,-1.263,,processed/spk04/070.wav
+spk04,71,hapus,Hapus sawi sama brokoli.,16000,3.253,-26.995771,0.731,0.0,41.186,0.79,0.63,4.972,0.329,,processed/spk04/071.wav
+spk04,72,hapus,"Nggak jadi beli buncis, kol, dan timun.",16000,4.28,-27.015574,0.383,0.0,41.232,0.95,0.48,3.887,-2.211,,processed/spk04/072.wav
+spk04,73,hapus,Batal beli kunyit sama kecap asin.,16000,3.947,-27.515688,0.59,0.0,42.52,1.13,0.52,5.263,1.01,,processed/spk04/073.wav
+spk04,74,hapus,Hapus tepung beras dari daftar.,16000,3.46,-27.435036,0.45,0.0,43.009,0.88,0.63,5.181,0.818,,processed/spk04/074.wav
+spk04,75,hapus,Gak usah beli sirup sama saus sambal.,16000,4.06,-28.354153,0.416,0.0,41.046,0.81,0.77,4.878,0.109,,processed/spk04/075.wav
+spk04,76,hapus,"Eh, hapus sabun cuci piring dan tisu.",16000,4.2,-28.918922,0.408,0.0,40.531,0.88,0.67,4.563,-0.629,terlalu pelan (-29 dBFS),processed/spk04/076.wav
+spk04,77,hapus,Batal air mineral sama jus jeruk.,16000,3.54,-26.24401,0.593,0.0,40.794,0.79,0.64,5.263,1.01,,processed/spk04/077.wav
+spk04,78,hapus,"Hapus susu, bawang putih, dan telur.",16000,3.48,-26.251898,0.692,0.0,40.904,0.8,0.38,4.825,-0.017,,processed/spk04/078.wav
+spk04,79,hapus,"Nggak jadi beli ayam, tahu, dan bawang merah.",16000,4.14,-27.224703,0.41,0.0,39.214,0.78,0.65,5.204,0.872,,processed/spk04/079.wav
+spk04,80,hapus,"Eh, batal beli cabai.",16000,3.42,-27.728672,0.555,0.0,41.267,0.93,0.6,3.743,-2.547,,processed/spk04/080.wav
+spk05,1,tambah,Tolong catat susu.,16000,2.836,-21.897366,0.707,0.0,35.892,0.09,0.91,3.297,-2.045,,processed/spk05/001.wav
+spk05,2,tambah,Beli telur sama ikan.,16000,3.945,-20.360168,0.836,0.0,35.27,0.09,1.05,2.867,-2.631,,processed/spk05/002.wav
+spk05,3,tambah,Catat bayam sama udang.,16000,3.519,-22.211617,0.713,0.0,34.577,0.06,1.12,3.448,-1.838,,processed/spk05/003.wav
+spk05,4,tambah,Tambah roti sama sirup ke daftar belanja.,16000,4.457,-20.649433,0.718,0.0,35.352,0.07,0.92,4.058,-1.006,,processed/spk05/004.wav
+spk05,5,tambah,Jangan lupa cabe sama tisu.,16000,2.58,-18.870153,0.761,0.0,35.926,0.04,0.55,5.076,0.383,ucapan mepet di awal,processed/spk05/005.wav
+spk05,6,tambah,"Tolong catat susu, bayam, telur, dan roti.",16000,5.311,-20.18979,0.838,0.0,38.304,0.06,0.91,3.009,-2.438,,processed/spk05/006.wav
+spk05,7,tambah,"Beli tomat, wortel, dan daging sapi.",16000,4.201,-18.74371,0.827,0.0,40.849,0.09,0.81,3.354,-1.968,,processed/spk05/007.wav
+spk05,8,tambah,"Tambahin tempe, tahu, dan kentang.",16000,3.86,-20.147682,0.827,0.0,36.113,0.05,0.87,3.425,-1.871,,processed/spk05/008.wav
+spk05,9,tambah,"Mau beli bawang merah, bawang putih, dan cabai.",16000,4.031,-19.654686,0.733,0.0,40.255,0.03,0.82,4.43,-0.498,ucapan mepet di awal,processed/spk05/009.wav
+spk05,10,tambah,"Catat ayam, kangkung, dan jeruk.",16000,2.921,-20.975065,0.734,0.0,36.336,0.01,0.93,4.592,-0.278,ucapan mepet di awal,processed/spk05/010.wav
+spk05,11,tambah,Besok beli beras sama minyak goreng.,16000,3.263,-21.692896,0.601,0.0,34.698,0.07,0.69,4.839,0.059,,processed/spk05/011.wav
+spk05,12,tambah,Masukin gula pasir sama gula merah ke list.,16000,3.092,-21.177862,0.768,0.0,24.381,0.02,0.37,5.597,1.094,ucapan mepet di awal,processed/spk05/012.wav
+spk05,13,tambah,Jangan lupa kecap manis dan garam.,16000,2.58,-22.96614,0.601,0.0,31.51,0.02,0.49,5.366,0.779,ucapan mepet di awal,processed/spk05/013.wav
+spk05,14,tambah,Beli mie instan lima bungkus.,16000,2.58,-21.258142,0.67,0.0,34.195,0.01,0.87,5.357,0.767,ucapan mepet di awal,processed/spk05/014.wav
+spk05,15,tambah,Catat telur sekilo.,16000,1.897,-23.215342,0.623,0.0,32.619,0.06,0.47,5.185,0.532,,processed/spk05/015.wav
+spk05,16,tambah,Tambahin minyak goreng dua liter sama santan.,16000,4.031,-23.235416,0.501,0.0,30.664,0.07,0.86,4.545,-0.341,,processed/spk05/016.wav
+spk05,17,tambah,Beli bayam dua ikat dan tomat setengah kilo.,16000,3.177,-22.17201,0.61,0.0,31.314,0.02,0.46,5.597,1.094,ucapan mepet di awal,processed/spk05/017.wav
+spk05,18,tambah,Jangan lupa bawang merah satu ons sama tepung beras.,16000,3.519,-19.350368,0.633,0.0,32.584,0.05,0.63,6.028,1.683,,processed/spk05/018.wav
+spk05,19,tambah,Catat pisang satu sisir sama semangka.,16000,2.665,-20.821936,0.752,0.0,31.456,0.08,0.47,6.19,1.904,,processed/spk05/019.wav
+spk05,20,tambah,Tambah susu tiga kotak sama apel.,16000,2.836,-19.40489,0.811,0.0,35.506,0.07,0.48,5.286,0.67,,processed/spk05/020.wav
+spk05,21,tambah,"Eh, tolong catat teh celup dan bawang bombay.",16000,3.689,-19.237879,0.724,0.0,34.29,0.12,0.34,4.05,-1.017,,processed/spk05/021.wav
+spk05,22,tambah,"Oh iya, beli sabun cuci piring sama saus sambal.",16000,4.287,-20.285742,0.76,0.0,34.254,0.01,1.1,5.063,0.366,ucapan mepet di awal,processed/spk05/022.wav
+spk05,23,tambah,"Apa ya, tambahin tepung terigu sama mentega.",16000,3.519,-20.608427,0.665,0.0,33.473,0.09,0.73,5.97,1.604,,processed/spk05/023.wav
+spk05,24,tambah,"Hmm, catat santan, tepung beras, dan gula merah.",16000,4.116,-19.742453,0.822,0.0,33.194,0.09,0.52,4.298,-0.679,,processed/spk05/024.wav
+spk05,25,tambah,"Stok habis, perlu tisu, air mineral, dan kopi.",16000,4.031,-19.65937,0.817,0.0,34.151,0.06,0.4,3.944,-1.162,,processed/spk05/025.wav
+spk05,26,tambah,"Beli daging sapi, udang, dan ikan.",16000,3.092,-19.241238,0.856,0.0,34.565,0.13,0.45,4.418,-0.515,,processed/spk05/026.wav
+spk05,27,tambah,"Tambahin kopi, teh celup, gula pasir, dan susu.",16000,4.031,-20.49319,0.832,0.0,32.104,0.06,0.47,4.31,-0.662,,processed/spk05/027.wav
+spk05,28,tambah,"Catat jahe, kunyit, dan bawang bombay.",16000,2.665,-18.542818,0.7,0.0,39.154,0.02,0.44,5.023,0.311,ucapan mepet di awal,processed/spk05/028.wav
+spk05,29,tambah,"Beli apel, pisang, jeruk, dan semangka.",16000,3.263,-22.152462,0.634,0.0,32.623,0.02,0.76,4.878,0.113,ucapan mepet di awal,processed/spk05/029.wav
+spk05,30,tambah,"Daftar belanja hari ini susu, roti, mentega, telur, dan sabun cuci piring.",16000,5.567,-18.2372,0.822,0.0,32.373,0.24,0.43,5.123,0.447,,processed/spk05/030.wav
+spk05,31,tambah,"Tolong catat sawi, brokoli, buncis, kol, dan timun.",16000,4.457,-18.53298,0.83,0.0,35.693,0.06,0.23,3.614,-1.612,,processed/spk05/031.wav
+spk05,32,tambah,"Beli ayam, tahu, tempe, bawang putih, cabai, dan kecap asin.",16000,5.225,-17.20006,0.901,0.0,40.788,0.06,0.77,4.338,-0.624,,processed/spk05/032.wav
+spk05,33,tambah,"Jangan lupa saus sambal, jus jeruk, sirup, dan telur puyuh.",16000,4.799,-17.973108,0.841,0.0,37.301,0.07,0.59,4.126,-0.913,,processed/spk05/033.wav
+spk05,34,tambah,"Catat kecap manis, kecap asin, garam, kunyit, dan jahe.",16000,4.713,-19.892933,0.883,0.0,38.652,0.08,0.79,4.45,-0.471,,processed/spk05/034.wav
+spk05,35,tambah,"Tambahin wortel, kentang, tomat, bayam, dan kangkung.",16000,3.519,-17.387875,0.888,0.0,41.927,0.03,0.52,4.746,-0.067,ucapan mepet di awal,processed/spk05/035.wav
+spk05,36,tambah,"Beli beras lima kilo, minyak goreng dua liter, gula pasir sekilo, dan telur sepuluh butir.",16000,6.079,-18.046902,0.872,0.0,36.578,0.05,0.75,5.703,1.24,,processed/spk05/036.wav
+spk05,37,tambah,"Mau beli bayem, sawi, sama brokoli.",16000,3.177,-18.256763,0.764,0.0,38.363,0.06,0.59,4.781,-0.02,,processed/spk05/037.wav
+spk05,38,tambah,"Catat buncis, kol, timun, dan telur puyuh.",16000,4.031,-18.349485,0.802,0.0,37.059,0.14,0.61,3.681,-1.521,,processed/spk05/038.wav
+spk05,39,tambah,Tambah mie instan dua dus sama tepung terigu.,16000,3.604,-18.32325,0.742,0.0,37.142,0.07,0.76,5.091,0.404,,processed/spk05/039.wav
+spk05,40,tambah,"Beli air mineral, susu kotak, dan jus jeruk.",16000,3.689,-21.198956,0.785,0.0,34.038,0.06,0.37,4.321,-0.647,,processed/spk05/040.wav
+spk05,41,centang,Susu sudah diambil.,16000,1.983,-18.672768,0.681,0.0,36.551,0.1,0.55,4.58,-0.294,,processed/spk05/041.wav
+spk05,42,centang,Udah dapat telor.,16000,2.324,-19.441616,0.817,0.0,40.271,0.85,0.55,6.667,2.554,,processed/spk05/042.wav
+spk05,43,centang,Bayam masuk keranjang.,16000,2.153,-19.129068,0.775,0.0,36.606,0.12,0.47,4.545,-0.341,,processed/spk05/043.wav
+spk05,44,centang,Ceklis roti.,16000,1.897,-21.383717,0.737,0.0,36.336,0.08,0.89,4.396,-0.545,,processed/spk05/044.wav
+spk05,45,centang,Centang tomat.,16000,2.495,-23.272715,0.791,0.0,34.885,0.08,0.74,2.424,-3.236,terlalu lambat untuk naskahnya (kata terulang/jeda panjang?),processed/spk05/045.wav
+spk05,46,centang,Sudah ambil wortel.,16000,1.983,-18.638483,0.739,0.0,35.134,0.16,0.55,4.8,0.007,,processed/spk05/046.wav
+spk05,47,centang,Tempe udah.,16000,1.983,-20.283615,0.795,0.0,36.445,0.12,0.81,3.883,-1.244,,processed/spk05/047.wav
+spk05,48,centang,Tahu sudah dapat.,16000,2.58,-20.805607,0.799,0.0,34.242,0.09,0.67,3.333,-1.995,,processed/spk05/048.wav
+spk05,49,centang,Cabai sudah di troli.,16000,1.897,-18.025333,0.745,0.0,36.524,0.07,0.41,5.0,0.28,,processed/spk05/049.wav
+spk05,50,centang,"Oke, kentang beres.",16000,2.068,-19.762981,0.726,0.0,28.908,0.46,0.33,4.762,-0.045,,processed/spk05/050.wav
+spk05,51,centang,Ceklis roti sama tomat.,16000,2.239,-18.33047,0.81,0.0,37.87,0.09,0.41,4.651,-0.197,,processed/spk05/051.wav
+spk05,52,centang,Susu dan telur sudah diambil.,16000,2.836,-17.93309,0.736,0.0,38.031,0.52,0.38,4.688,-0.147,,processed/spk05/052.wav
+spk05,53,centang,Udah dapat bayam sama wortel.,16000,2.665,-20.214178,0.733,0.0,35.813,0.09,0.53,4.926,0.179,,processed/spk05/053.wav
+spk05,54,centang,"Centang ayam, tahu, dan tempe.",16000,3.263,-19.62109,0.767,0.0,36.836,0.51,0.4,3.863,-1.273,,processed/spk05/054.wav
+spk05,55,centang,Bawang merah masuk keranjang.,16000,2.409,-20.099308,0.662,0.0,36.408,0.17,0.38,4.891,0.131,,processed/spk05/055.wav
+spk05,56,centang,Minyak goreng sudah diambil.,16000,2.409,-19.78601,0.765,0.0,52.074,0.09,1.01,6.202,1.919,,processed/spk05/056.wav
+spk05,57,centang,Gula pasir udah dapat.,16000,2.665,-22.459795,0.654,0.0,46.602,0.62,0.79,6.452,2.261,,processed/spk05/057.wav
+spk05,58,centang,Beras sudah di troli.,16000,2.068,-21.934187,0.729,0.0,51.856,0.01,0.76,5.469,0.919,ucapan mepet di awal,processed/spk05/058.wav
+spk05,59,centang,Mie instan masuk keranjang.,16000,2.324,-21.561062,0.798,0.0,47.384,0.14,0.61,5.161,0.5,,processed/spk05/059.wav
+spk05,60,centang,Kecap manis sudah diambil.,16000,2.153,-20.42155,0.779,0.0,51.052,0.12,0.4,4.969,0.237,,processed/spk05/060.wav
+spk05,61,centang,"Eh, telur puyuh udah dapat.",16000,2.324,-19.552704,0.772,0.0,47.503,0.02,0.56,5.233,0.597,ucapan mepet di awal,processed/spk05/061.wav
+spk05,62,centang,"Oh iya, bawang putih sudah diambil.",16000,2.751,-19.735956,0.672,0.0,48.183,0.05,0.57,5.213,0.571,,processed/spk05/062.wav
+spk05,63,centang,"Nah, kopi sama teh celup beres.",16000,3.007,-22.75624,0.759,0.0,42.871,0.21,0.43,4.255,-0.737,,processed/spk05/063.wav
+spk05,64,centang,"Hmm, ceklis garam.",16000,2.665,-22.191723,0.864,0.0,48.231,0.39,0.61,3.636,-1.582,,processed/spk05/064.wav
+spk05,65,centang,Pisang sudah masuk keranjang.,16000,2.239,-21.748127,0.782,0.0,49.977,0.03,0.79,6.429,2.229,ucapan mepet di awal,processed/spk05/065.wav
+spk05,66,centang,Kangkung dua ikat udah dapat.,16000,2.324,-20.723969,0.761,0.0,48.778,0.14,0.54,5.556,1.038,,processed/spk05/066.wav
+spk05,67,centang,"Sudah ambil bawang bombay, jahe, dan tepung terigu.",16000,4.031,-19.532473,0.782,0.0,49.373,0.17,0.5,4.79,-0.007,,processed/spk05/067.wav
+spk05,68,centang,"Gula merah, santan, dan mentega udah semua.",16000,3.433,-19.74687,0.814,0.0,48.997,0.08,0.64,5.204,0.559,,processed/spk05/068.wav
+spk05,69,centang,"Udang, ikan, dan daging sapi sudah di troli.",16000,3.945,-21.27145,0.75,0.0,47.994,0.47,0.34,4.487,-0.42,,processed/spk05/069.wav
+spk05,70,centang,"Centang jeruk, apel, dan semangka.",16000,2.751,-21.020193,0.817,0.0,47.315,0.28,0.28,4.608,-0.255,,processed/spk05/070.wav
+spk05,71,hapus,Hapus sawi sama brokoli.,16000,2.239,-20.893154,0.812,0.0,46.317,0.34,0.33,5.806,1.38,,processed/spk05/071.wav
+spk05,72,hapus,"Nggak jadi beli buncis, kol, dan timun.",16000,2.665,-19.274199,0.715,0.0,34.89,0.22,0.06,4.641,-0.21,,processed/spk05/072.wav
+spk05,73,hapus,Batal beli kunyit sama kecap asin.,16000,2.068,-21.186934,0.756,0.0,32.532,0.08,0.21,6.818,2.761,,processed/spk05/073.wav
+spk05,74,hapus,Hapus tepung beras dari daftar.,16000,2.239,-20.03368,0.828,0.0,45.046,0.21,0.29,5.814,1.39,,processed/spk05/074.wav
+spk05,75,hapus,Gak usah beli sirup sama saus sambal.,16000,2.409,-20.026379,0.68,0.0,41.794,0.19,0.3,6.316,2.075,,processed/spk05/075.wav
+spk05,76,hapus,"Eh, hapus sabun cuci piring dan tisu.",16000,3.263,-23.022915,0.752,0.0,44.72,0.16,0.59,4.819,0.033,,processed/spk05/076.wav
+spk05,77,hapus,Batal air mineral sama jus jeruk.,16000,2.239,-19.015285,0.815,0.0,42.745,0.01,0.3,5.759,1.316,ucapan mepet di awal,processed/spk05/077.wav
+spk05,78,hapus,"Hapus susu, bawang putih, dan telur.",16000,3.007,-20.989506,0.732,0.0,47.377,0.37,0.62,5.5,0.962,,processed/spk05/078.wav
+spk05,79,hapus,"Nggak jadi beli ayam, tahu, dan bawang merah.",16000,2.836,-18.75839,0.816,0.0,48.439,0.01,0.39,5.785,1.351,ucapan mepet di awal,processed/spk05/079.wav
+spk05,80,hapus,"Eh, batal beli cabai.",16000,2.495,-20.525387,0.853,0.0,50.475,0.12,0.74,4.348,-0.611,,processed/spk05/080.wav

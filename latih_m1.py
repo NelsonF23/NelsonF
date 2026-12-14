@@ -25,6 +25,8 @@ ap.add_argument("--lr", type=float, default=0.004, help="base lr ScaledAdam (pel
 ap.add_argument("--batch-count", type=int, default=100000, help="anggap model sudah lewat masa warm-up")
 ap.add_argument("--folds", nargs="*", type=int)
 ap.add_argument("--audio", default="processed")
+ap.add_argument("--aug", choices=["lama", "realistis"], default="lama",
+                help="lama = derau putih 15-35 dB (hasil laporan); realistis = AugmentasiRealistis di augment.py")
 ap.add_argument("--exp-dir", default="exp_m1")
 ap.add_argument("--fp16", type=int, default=1)
 ap.add_argument("--uji-cepat", action="store_true")
@@ -49,7 +51,8 @@ from optim import ScaledAdam, Eden                            # noqa: E402
 
 from data import load_dataset
 from splits import load_folds
-from augment import add_noise, speed_perturb
+from augment import add_noise, speed_perturb, AugmentasiRealistis
+AUG = None                                                    # diisi per putaran bila --aug realistis
 
 random.seed(0); np.random.seed(0); torch.manual_seed(0)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -116,7 +119,9 @@ def batch_of(keys, train, rng):
     feats = []
     for k in keys:
         y = wav[k]
-        if train:
+        if train and AUG is not None:
+            y = AUG(y, rng)
+        elif train:
             if rng.random() < 0.5: y = speed_perturb(y, rng.uniform(0.9, 1.1)).astype(np.float32)
             if rng.random() < 0.5:
                 n = np.random.default_rng(rng.randrange(10 ** 9)).standard_normal(len(y)).astype(np.float32)
@@ -217,6 +222,8 @@ for fi in sel:
     tr = [k for k in fold["train"] if k in meta]; va = [k for k in fold["val"] if k in meta]
     if a.uji_cepat: tr, va = tr[:16], va[:4]
     print(f"\n=== putaran {fi}: latih {len(tr)}, val {len(va)} | uji {fold['test'][0][0]} (tidak disentuh di sini) ===")
+    if a.aug == "realistis":                                  # bahan babble hanya dari data latih putaran ini
+        AUG = AugmentasiRealistis(pool=[wav[k] for k in tr])
     model, params = build_model()
     v0 = val_loss(model, va); print(f"  tanpa latih: val loss {v0:.3f}")
     names = [[n for n, _ in model.named_parameters()]]

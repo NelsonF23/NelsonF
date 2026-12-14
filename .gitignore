@@ -22,3 +22,7 @@ exp_m1/
 exp_m1_uji/
 
 log/
+
+# set uji bising (dibuat ulang dengan buat_uji_bising.py)
+processed_bising/
+hasil/bising/

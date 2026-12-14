@@ -19,6 +19,8 @@ ap.add_argument("--lr", type=float, default=3e-5)
 ap.add_argument("--folds", nargs="*", type=int, help="mis. --folds 0 1 (bawaan: semua)")
 ap.add_argument("--eval-device", default="cpu")
 ap.add_argument("--audio", default="processed")
+ap.add_argument("--aug", choices=["lama", "realistis"], default="lama",
+                help="lama = derau putih 15-35 dB (hasil laporan); realistis = AugmentasiRealistis di augment.py")
 ap.add_argument("--tag", default="xlsr_id")
 ap.add_argument("--uji-cepat", action="store_true")
 ap.add_argument("--izinkan-cpu", action="store_true", help="paksa jalan di CPU (sangat lambat)")
@@ -35,7 +37,8 @@ from splits import load_folds
 from hasil_io import open_writer
 from metrics import edit_distance
 from nlu import parse, normalize
-from augment import add_noise, speed_perturb
+from augment import add_noise, speed_perturb, AugmentasiRealistis
+AUG = None                                                    # diisi per putaran bila --aug realistis
 
 random.seed(0); np.random.seed(0); torch.manual_seed(0)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -60,6 +63,8 @@ norm = lambda y: ((y - y.mean()) / (y.std() + 1e-7)).astype(np.float32)
 
 
 def augment(y, rng):
+    if AUG is not None:
+        return AUG(y, rng)
     if rng.random() < 0.5:
         y = speed_perturb(y, rng.uniform(0.9, 1.1))
     if rng.random() < 0.5:
@@ -117,6 +122,8 @@ folds = load_folds()
 sel = a.folds if a.folds is not None else ([0] if a.uji_cepat else range(len(folds)))
 outdir = "hasil_uji" if a.uji_cepat else "hasil"
 akhiran = "_f" + "_".join(map(str, sel)) if (a.folds is not None and not a.uji_cepat) else ""
+if a.aug == "realistis" or a.audio != "processed":     # jangan timpa hasil laporan
+    akhiran += ("_augreal" if a.aug == "realistis" else "") + ("_" + a.audio.rstrip("/").split("/")[-1] if a.audio != "processed" else "")
 f0, w0 = open_writer(f"{outdir}/m2_zeroshot{akhiran}.csv")
 f1, w1 = open_writer(f"{outdir}/m2_finetune{akhiran}.csv")
 epochs = 2 if a.uji_cepat else a.epochs
@@ -130,6 +137,8 @@ for fi in sel:
     if a.uji_cepat:
         tr, va, te = tr[:8], va[:4], te[:4]
     print(f"\n=== putaran {fi}: latih {len(tr)}, val {len(va)}, uji {len(te)} ===")
+    if a.aug == "realistis":                                  # bahan babble hanya dari data latih putaran ini
+        AUG = AugmentasiRealistis(pool=[wav[k] for k in tr])
     model = Wav2Vec2ForCTC.from_pretrained(a.model, ctc_loss_reduction="mean", ctc_zero_infinity=True,
                                            mask_time_prob=0.05, layerdrop=0.0)
     (model.freeze_feature_encoder if hasattr(model, "freeze_feature_encoder")
